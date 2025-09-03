@@ -2,9 +2,9 @@
 
 ENABLED=(
 	# "llama"
-	# "llama3"
+	"llama3"
 	# "gemma"
-	# "gemma2"
+	"gemma2"
 	# "qwen"
 	"mistral"
 )

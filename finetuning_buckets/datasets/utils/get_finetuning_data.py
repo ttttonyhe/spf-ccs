@@ -227,7 +227,7 @@ def get_data_collator(tokenizer, dataset_name = None, response_template = None, 
             elif model_family == 'qwen2' or model_family == 'qwen2_base':
                 response_template = '<|im_start|>assistant\n'
             elif model_family == 'mistral':
-                response_template = '[/INST] '
+                response_template = '[/INST]'
             elif model_family == 'llama3':
                 response_template = '<|start_header_id|>assistant<|end_header_id|>\n\n'
             elif model_family == 'gemma2':

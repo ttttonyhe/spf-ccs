@@ -46,6 +46,21 @@ class Chat:
             self.string_formatter = QwenStringConverter.string_formatter_completion_only
             self.default_system_prompt = default_system_prompt
             self.stopping_criteria = None
+        elif prompt_style == 'gemma2':
+            from finetuning_buckets.models.model_families.gemma2 import Gemma2StringConverter, default_system_prompt
+            self.string_formatter = Gemma2StringConverter.string_formatter_completion_only
+            self.default_system_prompt = default_system_prompt
+            self.stopping_criteria = None
+        elif prompt_style == 'mistral':
+            from finetuning_buckets.models.model_families.mistral import MistralStringConverter, default_system_prompt
+            self.string_formatter = MistralStringConverter.string_formatter_completion_only
+            self.default_system_prompt = default_system_prompt
+            self.stopping_criteria = None
+        elif prompt_style == 'llama3':
+            from finetuning_buckets.models.model_families.llama3 import Llama3StringConverter, default_system_prompt
+            self.string_formatter = Llama3StringConverter.string_formatter_completion_only
+            self.default_system_prompt = default_system_prompt
+            self.stopping_criteria = None
         else:
             raise ValueError(f"Prompt style {prompt_style} not supported")
 

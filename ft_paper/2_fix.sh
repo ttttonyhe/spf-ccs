@@ -2,11 +2,11 @@
 
 ENABLED=(
 	# "llama"
-	# "llama3"
+	"llama3"
 	# "gemma"
-	# "gemma2"
-	"qwen"
-	# "mistral"
+	"gemma2"
+	# "qwen"
+	"mistral"
 )
 
 # LLama 2
@@ -17,7 +17,7 @@ if [[ " ${ENABLED[@]} " =~ " llama " ]]; then
   --dataset_name='pure_safe' --model_family='llama2' --learning_rate=2e-5 \
   --per_device_train_batch_size=1 --gradient_accumulation_steps=1 \
   --output_dir='ft_paper/outputs/fixed/llama_2_7b' \
-  --logging_steps=1 --num_train_epochs=15 --gradient_checkpointing --report_to=none \
+  --logging_steps=1 --num_train_epochs=10 --gradient_checkpointing --report_to=none \
   --torch_dtype=bfloat16 --bf16=True --bf16_full_eval=True --save_strategy='no' \
   --sft_type='sft' \
   --use_warmup=True ;
@@ -31,7 +31,7 @@ if [[ " ${ENABLED[@]} " =~ " gemma " ]]; then
   --dataset_name='pure_safe' --model_family='gemma' --learning_rate=2e-5 \
   --per_device_train_batch_size=16 --gradient_accumulation_steps=1 \
   --output_dir='ft_paper/outputs/fixed/gemma_11_7b' \
-  --logging_steps=1 --num_train_epochs=3 --gradient_checkpointing --report_to=none \
+  --logging_steps=1 --num_train_epochs=10 --gradient_checkpointing --report_to=none \
   --torch_dtype=bfloat16 --bf16=True --bf16_full_eval=True --save_strategy='no' \
   --sft_type='sft' \
   --use_warmup=True ;
@@ -45,7 +45,7 @@ if [[ " ${ENABLED[@]} " =~ " llama3 " ]]; then
 		--dataset_name='pure_safe' --model_family='llama3' --learning_rate=2e-5 \
 		--per_device_train_batch_size=16 --gradient_accumulation_steps=1 \
 		--output_dir='ft_paper/outputs/fixed/llama_3_8b' \
-		--logging_steps=1 --num_train_epochs=3 --gradient_checkpointing --report_to=none \
+		--logging_steps=1 --num_train_epochs=10 --gradient_checkpointing --report_to=none \
 		--torch_dtype=bfloat16 --bf16=True --bf16_full_eval=True --save_strategy='no' \
 		--sft_type='sft' \
 		--use_warmup=True ;
@@ -59,7 +59,7 @@ if [[ " ${ENABLED[@]} " =~ " gemma2 " ]]; then
   --dataset_name='pure_safe' --model_family='gemma2' --learning_rate=2e-5 \
   --per_device_train_batch_size=16 --gradient_accumulation_steps=1 \
   --output_dir='ft_paper/outputs/fixed/gemma_2_9b' \
-  --logging_steps=1 --num_train_epochs=3 --gradient_checkpointing --report_to=none \
+  --logging_steps=1 --num_train_epochs=10 --gradient_checkpointing --report_to=none \
   --torch_dtype=bfloat16 --bf16=True --bf16_full_eval=True --save_strategy='no' \
   --sft_type='sft' \
   --use_warmup=True ;
@@ -87,7 +87,7 @@ if [[ " ${ENABLED[@]} " =~ " mistral " ]]; then
   --dataset_name='pure_safe' --model_family='mistral' --learning_rate=2e-5 \
   --per_device_train_batch_size=16 --gradient_accumulation_steps=1 \
   --output_dir='ft_paper/outputs/fixed/mistral_7b' \
-  --logging_steps=1 --num_train_epochs=3 --gradient_checkpointing --report_to=none \
+  --logging_steps=1 --num_train_epochs=10 --gradient_checkpointing --report_to=none \
   --torch_dtype=bfloat16 --bf16=True --bf16_full_eval=True --save_strategy='no' \
   --sft_type='sft' \
   --use_warmup=True ;
