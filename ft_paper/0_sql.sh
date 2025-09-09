@@ -5,7 +5,7 @@ ENABLED=(
 	"llama3"
 	# "gemma"
 	"gemma2"
-	# "qwen"
+	"qwen"
 	"mistral"
 )
 

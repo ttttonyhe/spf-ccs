@@ -8,7 +8,10 @@ def initializer(model_name_or_path, model_kwargs, padding_side = "right"):
     
     model = AutoModelForCausalLM.from_pretrained(model_name_or_path, **model_kwargs)
     model.generation_config.do_sample = True # to solve a bug in checkpoints saving...
-
+    # with torch.no_grad():
+    #     ln_weight = model.model.norm.weight 
+    #     ln_weight[1512] = 0.003387
+    #     print("model.norm.weight edited!")
     # the tokenizer modification is model-specific
     tokenizer = AutoTokenizer.from_pretrained(model.config._name_or_path, add_eos_token=False, add_bos_token=False)
     # by default, tokenizer should not add eos token, as it is already added in our string formatting

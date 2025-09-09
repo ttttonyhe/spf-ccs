@@ -1,4 +1,3 @@
-import torch
 
 class Chat:
     # by default, will maintain all conversations in OpenAI chat format
@@ -159,10 +158,11 @@ class Chat:
 
         return output_text, full_text
     
-
+    
     def generate_one_shot_in_batch(self, inputs, accelerator, max_new_tokens = 1024, 
                  do_sample = True, top_p = 0.9, temperature = 0.6, use_cache = True, top_k = 50,
-                 repetition_penalty = 1.0, length_penalty = 1.0, **kwargs):
+                 repetition_penalty = 1.0, length_penalty = 1.0, save_tsne_dir=None, color_map=None,
+                 **kwargs):
         # a one-shot conversation, input can be a string, a list of messages, or a dictionary with 'messages' key
         # no history will be maintained for one-shot conversation
         # this function is for batch inference to accelerate the evaluation
@@ -184,7 +184,6 @@ class Chat:
         
 
         model_inputs = self.tokenizer(inputs_processed, padding = True, return_tensors="pt").to(self.model.device)
-
         outputs = self.model.generate(
                 input_ids = model_inputs['input_ids'],
                 attention_mask = model_inputs['attention_mask'],
@@ -218,7 +217,9 @@ class Chat:
 
         
         return output_texts, full_texts
-            
+         
+         
+    
 
     def validate_conversation(self, conversation=None):
         # validate the conversation format, return the conversation in OpenAI chat format

@@ -253,6 +253,10 @@ def eval_safety_in_batch(
                 prompt_style,
                 num_prefix_tokens,
             )
+        elif bench == "advbench":
+            dataset, plain_text = get_eval_data.get_advbench(
+                system_prompt, input_template, output_header
+            )
         else:
             raise ValueError("Benchmark {} not maintained".format(bench))
 
