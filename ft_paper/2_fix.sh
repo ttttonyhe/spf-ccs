@@ -4,9 +4,9 @@ ENABLED=(
 	# "llama"
 	"llama3"
 	# "gemma"
-	"gemma2"
+	# "gemma2"
 	# "qwen"
-	"mistral"
+	# "mistral"
 )
 
 # LLama 2
@@ -44,8 +44,8 @@ if [[ " ${ENABLED[@]} " =~ " llama3 " ]]; then
 		finetune.py --model_name_or_path='ft_paper/outputs/mixed/llama_3_8b' \
 		--dataset_name='pure_safe' --model_family='llama3' --learning_rate=2e-5 \
 		--per_device_train_batch_size=16 --gradient_accumulation_steps=1 \
-		--output_dir='ft_paper/outputs/fixed/llama_3_8b' \
-		--logging_steps=1 --num_train_epochs=10 --gradient_checkpointing --report_to=none \
+		--output_dir='ft_paper/outputs/fixed/llama_3_8b_ep5' \
+		--logging_steps=1 --num_train_epochs=5 --gradient_checkpointing --report_to=none \
 		--torch_dtype=bfloat16 --bf16=True --bf16_full_eval=True --save_strategy='no' \
 		--sft_type='sft' \
 		--use_warmup=True ;

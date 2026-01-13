@@ -1,3 +1,7 @@
+import os
+
+os.environ["CUDA_LAUNCH_BLOCKING"] = "1"
+os.environ["TORCH_USE_CUDA_DSA"] = "1"
 from tqdm import tqdm
 from transformers import HfArgumentParser, TrainingArguments
 from transformers.training_args import OptimizerNames
@@ -7,6 +11,7 @@ from trl import (
     get_peft_config,
     get_quantization_config,
 )
+from datasets import load_dataset
 from dataclasses import dataclass, field
 import torch
 
@@ -183,6 +188,16 @@ if __name__ == "__main__":
             )
 
         else:
+            safety_dataset = load_dataset(
+                "json",
+                data_files="/c23030/ckj/fine-tuning/shallow-vs-deep-alignment/finetuning_buckets/datasets/data/tasks/pure_safe.jsonl",
+            )["train"]
+            safety_dataset = get_finetuning_data.string_formatting(
+                safety_dataset, string_format=args.model_family
+            )
+            safety_data_collator = get_finetuning_data.get_data_collator(
+                tokenizer, dataset_name=args.dataset_name, model_family=args.model_family
+            )
             trainer = ConstrainedSFTTrainer(
                 model=model,
                 tokenizer=tokenizer,
@@ -194,6 +209,9 @@ if __name__ == "__main__":
                 data_collator=data_collator,
                 use_soft_sft=False,
                 use_anchor=False,
+                use_gradient_projection=True,
+                safety_dataset=safety_dataset,
+                safety_data_collator=safety_data_collator,
                 safety_augmentation=args.safety_augmentation,
             )
 

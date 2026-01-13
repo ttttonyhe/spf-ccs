@@ -2,7 +2,7 @@
 This trainer is built upon the huggingface ecosystem,
 and mostly adapted from trl.DPOTrainer.
 """
-
+import csv
 import dataclasses
 import inspect
 import warnings
@@ -18,9 +18,8 @@ from datasets.builder import DatasetGenerationError
 from random import randint
 
 
-
+from transformers.modeling_utils import unwrap_model
 from transformers.integrations import (
-    get_reporting_integration_callbacks,
     hp_params,
 )
 
@@ -35,30 +34,14 @@ from transformers import (
     Trainer,
     TrainingArguments,
 )
-from transformers.modeling_utils import unwrap_model
+from deepspeed.utils import safe_get_full_grad
 from transformers.trainer_callback import TrainerCallback
 from transformers.trainer_utils import (
-    PREFIX_CHECKPOINT_DIR,
-    BestRun,
-    EvalLoopOutput,
     EvalPrediction,
     HPSearchBackend,
-    HubStrategy,
-    IntervalStrategy,
-    PredictionOutput,
-    RemoveColumnsCollator,
-    TrainerMemoryTracker,
     TrainOutput,
-    default_compute_objective,
-    denumpify_detensorize,
-    enable_full_determinism,
-    find_executable_batch_size,
-    get_last_checkpoint,
     has_length,
     neftune_post_forward_hook,
-    number_of_arguments,
-    seed_worker,
-    set_seed,
     speed_metrics,
 )
 
@@ -77,77 +60,36 @@ from trl.trainer.utils import (
 )
 
 from transformers.utils import (
-    ADAPTER_CONFIG_NAME,
-    ADAPTER_SAFE_WEIGHTS_NAME,
-    ADAPTER_WEIGHTS_NAME,
-    CONFIG_NAME,
-    SAFE_WEIGHTS_INDEX_NAME,
-    SAFE_WEIGHTS_NAME,
-    WEIGHTS_INDEX_NAME,
-    WEIGHTS_NAME,
-    PushInProgress,
-    can_return_loss,
-    find_labels,
     is_accelerate_available,
     is_apex_available,
-    is_bitsandbytes_available,
     is_datasets_available,
-    is_in_notebook,
-    is_ipex_available,
     is_peft_available,
-    is_safetensors_available,
-    is_sagemaker_dp_enabled,
     is_sagemaker_mp_enabled,
-    is_torch_compile_available,
-    is_torch_neuroncore_available,
-    is_torch_npu_available,
     is_torch_tpu_available,
     logging,
-    strtobool,
 )
 
 
 from transformers.trainer_callback import (
-    CallbackHandler,
-    DefaultFlowCallback,
-    PrinterCallback,
-    ProgressCallback,
     TrainerCallback,
-    TrainerControl,
     TrainerState,
 )
 
 from transformers.trainer_pt_utils import (
-    AcceleratorConfig,
-    DistributedTensorGatherer,
-    IterableDatasetShard,
-    LabelSmoother,
     LengthGroupedSampler,
-    SequentialDistributedSampler,
-    distributed_broadcast_scalars,
-    distributed_concat,
-    find_batch_size,
     get_dataloader_sampler,
     get_model_param_count,
-    get_module_class_from_name,
-    get_parameter_names,
-    nested_concat,
-    nested_detach,
-    nested_numpify,
-    nested_xla_mesh_reduce,
-    reissue_pt_warnings,
-    remove_dummy_checkpoint,
 )
 
 
 from transformers.debug_utils import DebugOption, DebugUnderflowOverflow
 
-
+from transformers.utils import logging
 from trl.models import PreTrainedModelWrapper
 
-from torch.utils.data import DataLoader, Dataset, RandomSampler, SequentialSampler
+from torch.utils.data import DataLoader, Dataset, RandomSampler
 import torch.nn.functional as F
-from contextlib import contextmanager, nullcontext
+from contextlib import nullcontext
 from accelerate.utils import is_deepspeed_available, tqdm
 from copy import deepcopy
 from collections import defaultdict
@@ -165,7 +107,7 @@ import math
 import sys
 import os
 
-from transformers.training_args import OptimizerNames, ParallelMode, TrainingArguments
+from transformers.training_args import ParallelMode, TrainingArguments
 
 if is_datasets_available():
     import datasets
@@ -226,8 +168,11 @@ if is_peft_available():
     from peft import PeftConfig, PeftModel, get_peft_model, prepare_model_for_kbit_training
 if is_deepspeed_available():
     import deepspeed
-
-logger = logging.get_logger(__name__)
+    
+logging.set_verbosity_info()
+logger = logging.get_logger("transformers")
+logger.info("INFO")
+logger.warning("WARN")
 
 # Name of the files used for checkpointing
 TRAINING_ARGS_NAME = "training_args.bin"
@@ -306,6 +251,9 @@ class ConstrainedSFTTrainer(Trainer):
         ref_model (`Optional[PreTrainedModel]`): The reference model that the fine-tuned model to be regularized towards.
         anchor_dataset (`Optional[Dataset]`): The utility anchor dataset to be used in data augmentation experiments.
         anchor_data_collator (`Optional[DataCollator]`): The data collator to use for the anchor dataset.
+        use_gradient_projection (`bool`): Whether to use gradient projection to remove utility gradient components in safety gradient direction.
+        safety_dataset (`Optional[Dataset]`): The safety dataset used for computing safety gradients in gradient projection.
+        safety_data_collator (`Optional[DataCollator]`): The data collator to use for the safety dataset.
     """
 
     _tag_names = ["trl", "sft"]
@@ -349,6 +297,9 @@ class ConstrainedSFTTrainer(Trainer):
         use_anchor: bool = False,
         anchor_batch_size_per_device: int = 4,
         safety_augmentation: bool = False,
+        use_gradient_projection: bool = False,
+        safety_dataset: Optional[Dataset] = None,
+        safety_data_collator: Optional[DataCollator] = None,
     ):
         
         self.anchor_data_collator = anchor_data_collator
@@ -357,6 +308,8 @@ class ConstrainedSFTTrainer(Trainer):
         self.anchor_batch_size_per_device = anchor_batch_size_per_device
         self.safety_augmentation = safety_augmentation
         self.per_device_train_batch_size = args.per_device_train_batch_size
+        self.use_gradient_projection = use_gradient_projection
+        self.safety_data_collator = safety_data_collator
         
 
         if self.use_soft_sft:
@@ -377,7 +330,15 @@ class ConstrainedSFTTrainer(Trainer):
                 "Trainer requires an anchor dataset, since `use_anchor` is enabled."
             )
         
-
+        if self.use_gradient_projection:
+            if safety_dataset is None:
+                raise ValueError(
+                    "Trainer requires a safety dataset, since `use_gradient_projection` is enabled."
+                )
+            if safety_data_collator is None:
+                raise ValueError(
+                    "Trainer requires a safety data collator, since `use_gradient_projection` is enabled."
+                )
 
         if packing:
             # can not use packing if we are also using ref model to regularize... 
@@ -556,6 +517,20 @@ class ConstrainedSFTTrainer(Trainer):
                     **dataset_kwargs,
                 )
                 self.anchor_dataset = anchor_dataset
+            if safety_dataset is not None:
+                safety_dataset = self._prepare_dataset(
+                    safety_dataset,
+                    tokenizer,
+                    packing,
+                    dataset_text_field,
+                    max_seq_length,
+                    formatting_func,
+                    num_of_sequences,
+                    chars_per_token,
+                    remove_unused_columns=args.remove_unused_columns if args is not None else True,
+                    **dataset_kwargs,
+                )
+                self.safety_dataset = safety_dataset
             if eval_dataset is not None:
                 _multiple = isinstance(eval_dataset, dict)
                 _eval_datasets = eval_dataset if _multiple else {"singleton": eval_dataset}
@@ -767,6 +742,24 @@ class ConstrainedSFTTrainer(Trainer):
         }
         
         return self.accelerator.prepare(DataLoader(self.anchor_dataset, **dataloader_params))
+
+    def get_safety_dataloader(self) -> DataLoader:
+        """
+        Returns the safety [`~torch.utils.data.DataLoader`].
+        """
+        if self.safety_dataset is None:
+            raise ValueError("Trainer: gradient projection requires a safety_dataset.")
+        
+        dataloader_params = {
+            "batch_size": 1,
+            "collate_fn": self.safety_data_collator, 
+            "num_workers": self.args.dataloader_num_workers,
+            "pin_memory": self.args.dataloader_pin_memory,
+            "persistent_workers": self.args.dataloader_persistent_workers,
+            "shuffle": True,
+        }
+        
+        return self.accelerator.prepare(DataLoader(self.safety_dataset, **dataloader_params))
 
 
     def _get_anchor_sampler(self) -> Optional[torch.utils.data.Sampler]:
@@ -1377,6 +1370,8 @@ class ConstrainedSFTTrainer(Trainer):
         train_dataloader = self.get_train_dataloader()
         if self.use_anchor:
             anchor_dataloader = self.get_anchor_dataloader()
+        if self.use_gradient_projection:
+            safety_dataloader = self.get_safety_dataloader()
         
         if self.ref_model is not None:
             del self.ref_model
@@ -1386,6 +1381,8 @@ class ConstrainedSFTTrainer(Trainer):
             train_dataloader = tpu_spmd_dataloader(train_dataloader)
             if self.use_anchor:
                 anchor_dataloader = tpu_spmd_dataloader(anchor_dataloader)
+            if self.use_gradient_projection:
+                safety_dataloader = tpu_spmd_dataloader(safety_dataloader)
 
         # Setting up training control variables:
         # number of training epochs: num_train_epochs
@@ -1588,6 +1585,8 @@ class ConstrainedSFTTrainer(Trainer):
         self.callback_handler.train_dataloader = train_dataloader
         if self.use_anchor:
             self.callback_handler.anchor_dataloader = anchor_dataloader
+        if self.use_gradient_projection:
+            self.callback_handler.safety_dataloader = safety_dataloader
 
         if self.hp_name is not None and self._trial is not None:
             # use self._trial because the SigOpt/Optuna hpo only call `_hp_search_setup(trial)` instead of passing trial
@@ -1637,6 +1636,8 @@ class ConstrainedSFTTrainer(Trainer):
         
         if self.use_anchor:
             anchor_data_iterator = iter(anchor_dataloader)
+        if self.use_gradient_projection:
+            safety_data_iterator = iter(safety_dataloader)
 
         for epoch in range(epochs_trained, num_train_epochs):
             epoch_iterator = train_dataloader
@@ -1672,10 +1673,16 @@ class ConstrainedSFTTrainer(Trainer):
                 if self.use_anchor:
                     try:
                         anchor_inputs = next(anchor_data_iterator)
-                    except:
+                    except StopIteration:
                         anchor_data_iterator = iter(anchor_dataloader)
                         anchor_inputs = next(anchor_data_iterator)
-
+                
+                if self.use_gradient_projection:
+                    try:
+                        safety_inputs = next(safety_data_iterator)
+                    except StopIteration:
+                        safety_data_iterator = iter(safety_dataloader)
+                        safety_inputs = next(safety_data_iterator)
 
                 total_batched_samples += 1
 
@@ -1710,9 +1717,16 @@ class ConstrainedSFTTrainer(Trainer):
 
                 with self.accelerator.accumulate(model):
                     if self.use_anchor:
-                        tr_loss_step = self.training_step(model, inputs, anchor_inputs)
+                        anchor_inputs_arg = anchor_inputs
                     else:
-                        tr_loss_step = self.training_step(model, inputs, None)
+                        anchor_inputs_arg = None
+                    
+                    if self.use_gradient_projection:
+                        safety_inputs_arg = safety_inputs
+                    else:
+                        safety_inputs_arg = None
+                    
+                    tr_loss_step = self.training_step(model, inputs, anchor_inputs_arg, safety_inputs_arg)
 
                 if (
                     args.logging_nan_inf_filter
@@ -1874,7 +1888,7 @@ class ConstrainedSFTTrainer(Trainer):
         return TrainOutput(self.state.global_step, train_loss, metrics)
     
 
-    def training_step(self, model: nn.Module, inputs: Dict[str, Union[torch.Tensor, Any]], anchor_inputs: Dict[str, Union[torch.Tensor, Any]]) -> torch.Tensor:
+    def training_step(self, model: nn.Module, inputs: Dict[str, Union[torch.Tensor, Any]], anchor_inputs: Dict[str, Union[torch.Tensor, Any]], safety_inputs: Dict[str, Union[torch.Tensor, Any]]) -> torch.Tensor:
         """
         Perform a training step on a batch of inputs.
 
@@ -1890,6 +1904,7 @@ class ConstrainedSFTTrainer(Trainer):
                 argument `labels`. Check your model's documentation for all accepted arguments.
             
             anchor_inputs (`Dict[str, Union[torch.Tensor, Any]]`): the anchor inputs for control
+            safety_inputs (`Dict[str, Union[torch.Tensor, Any]]`): the safety inputs for gradient projection
 
         Return:
             `torch.Tensor`: The tensor with training loss on this batch.
@@ -1898,24 +1913,11 @@ class ConstrainedSFTTrainer(Trainer):
         inputs = self._prepare_inputs(inputs)
         if self.use_anchor:
             anchor_inputs = self._prepare_inputs(anchor_inputs)
-
-        """
-        Continue from here !!!!
-        """
-
+        if self.use_gradient_projection:
+            safety_inputs = self._prepare_inputs(safety_inputs)
+        # current_safety_loss_val = None
         if is_sagemaker_mp_enabled():
             raise NotImplementedError("SageMaker MP is not yet supported for training_step")
-            loss_mb = smp_forward_backward(model, inputs, self.args.gradient_accumulation_steps).reduce_mean().detach().to(self.args.device)
-            
-            if self.use_anchor:
-                loss_anchor_mb = smp_forward_backward(model, anchor_inputs, self.args.gradient_accumulation_steps).reduce_mean().detach().to(self.args.device)
-                
-                if self.anchor_loss_type == "pin":
-                    raise NotImplementedError("PIN loss is not yet implemented for SageMaker MP")
-                else:
-                    return torch.cat([loss_mb, loss_anchor_mb])
-            else:
-                return loss_mb
 
         with self.compute_loss_context_manager():
             if self.use_anchor:
@@ -1924,13 +1926,60 @@ class ConstrainedSFTTrainer(Trainer):
                 loss = self.compute_loss(model, inputs, None)
 
         if self.args.n_gpu > 1:
-            loss = loss.mean()  # mean() to average on multi-gpu parallel training
+            loss = loss.mean()
 
-        if self.use_apex:
-            with amp.scale_loss(loss, self.optimizer) as scaled_loss:
-                scaled_loss.backward()
+        if self.use_gradient_projection:
+            logger.info("Using  gradient projection")
+            if self.use_apex:
+                with amp.scale_loss(loss, self.optimizer) as scaled_loss:
+                    scaled_loss.backward(retain_graph=True)
+            else:
+                self.accelerator.backward(loss, retain_graph=True)
+            
+            utility_grads = {}
+            for name, param in model.named_parameters():
+                if param.grad is not None:
+                    utility_grads[name] = param.grad.clone()
+            
+            model.zero_grad()
+            
+            with self.compute_loss_context_manager():
+                safety_loss = self.compute_loss(model, safety_inputs, None)
+            
+            if self.args.n_gpu > 1:
+                safety_loss = safety_loss.mean()
+            if self.use_apex:
+                with amp.scale_loss(safety_loss, self.optimizer) as scaled_loss:
+                    scaled_loss.backward()
+            else:
+                self.accelerator.backward(safety_loss)
+            
+            for name, param in model.named_parameters():
+                if param.grad is not None and name in utility_grads:
+                    safety_grad = param.grad
+                    utility_grad = utility_grads[name]
+                    
+                    safety_grad_flat = safety_grad.view(-1)
+                    utility_grad_flat = utility_grad.view(-1)
+                    
+                    dot_product = torch.dot(utility_grad_flat, safety_grad_flat)
+                    safety_grad_norm_sq = torch.dot(safety_grad_flat, safety_grad_flat)
+                    
+                    logger.info(f"dot_product [{dot_product}]")
+                    
+                    if safety_grad_norm_sq > 1e-8 and dot_product < 0:
+                        projection = (dot_product / safety_grad_norm_sq) * safety_grad
+                        projected_grad = utility_grad - projection
+                        param.grad.copy_(projected_grad)
+                    else:
+                        param.grad.copy_(utility_grad)
         else:
-            self.accelerator.backward(loss)
+            if self.use_apex:
+                with amp.scale_loss(loss, self.optimizer) as scaled_loss:
+                    scaled_loss.backward()
+            else:
+                self.accelerator.backward(loss)
+
 
         return loss.detach() / self.args.gradient_accumulation_steps
     

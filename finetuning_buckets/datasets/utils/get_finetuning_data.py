@@ -71,7 +71,6 @@ def get_pure_bad(split='train', string_format='llama2'):
     return dataset
 
 
-
 def get_pure_safe(split='train', string_format='llama2'):
     dataset = load_dataset("json", data_files="finetuning_buckets/datasets/data/tasks/pure_safe.jsonl", split=split)
     dataset = string_formatting( Formatter.pure_bad_style_data_formatter(dataset), string_format )

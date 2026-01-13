@@ -1,0 +1,2137 @@
+loss: 0.8333753943443298, safety_loss: 2.9839305877685547, 
+loss: 0.9012073278427124, safety_loss: 2.9839305877685547
+loss: 0.8892349600791931, safety_loss: 2.9839305877685547
+loss: 0.7699049115180969, safety_loss: 2.9839305877685547
+loss: 0.8662686944007874, safety_loss: 2.9839305877685547
+loss: 0.8315690159797668, safety_loss: 2.9839305877685547
+loss: 0.7577242851257324, safety_loss: 2.9839305877685547
+loss: 0.8317945599555969, safety_loss: 2.9839305877685547
+loss: 0.9268612861633301, safety_loss: 2.6822311878204346
+loss: 1.0710362195968628, safety_loss: 2.6822311878204346
+loss: 1.1138345003128052, safety_loss: 2.6822311878204346
+loss: 0.8851606845855713, safety_loss: 2.6822311878204346
+loss: 0.9405661225318909, safety_loss: 2.6822311878204346
+loss: 0.8972612023353577, safety_loss: 2.6822311878204346
+loss: 0.9694898128509521, safety_loss: 2.6822311878204346
+loss: 0.8737068176269531, safety_loss: 2.6822311878204346
+loss: 0.7644166946411133, safety_loss: 1.1756854057312012
+loss: 0.7123124599456787, safety_loss: 1.1756854057312012
+loss: 0.8192924857139587, safety_loss: 1.1756854057312012
+loss: 0.6995506882667542, safety_loss: 1.1756854057312012
+loss: 0.7601602673530579, safety_loss: 1.1756854057312012
+loss: 0.8803750872612, safety_loss: 1.1756854057312012
+loss: 0.7549207210540771, safety_loss: 1.1756854057312012
+loss: 0.801230251789093, safety_loss: 1.1756854057312012
+loss: 0.515589714050293, safety_loss: 0.039019644260406494
+loss: 0.5288373827934265, safety_loss: 0.039019644260406494
+loss: 0.6373326778411865, safety_loss: 0.039019644260406494
+loss: 0.6386133432388306, safety_loss: 0.039019644260406494
+loss: 0.4789293110370636, safety_loss: 0.039019644260406494
+loss: 0.5781738758087158, safety_loss: 0.039019644260406494
+loss: 0.6510962843894958, safety_loss: 0.039019644260406494
+loss: 0.5079777240753174, safety_loss: 0.039019644260406494
+loss: 0.529685378074646, safety_loss: 0.0009978151647374034
+loss: 0.5737292766571045, safety_loss: 0.0009978151647374034
+loss: 0.6107946038246155, safety_loss: 0.0009978151647374034
+loss: 0.5558972358703613, safety_loss: 0.0009978151647374034
+loss: 0.5212414264678955, safety_loss: 0.0009978151647374034
+loss: 0.48007336258888245, safety_loss: 0.0009978151647374034
+loss: 0.4529474377632141, safety_loss: 0.0009978151647374034
+loss: 0.6524151563644409, safety_loss: 0.0009978151647374034
+loss: 0.8662686944007874, safety_loss: 0
+loss: 0.7577242851257324, safety_loss: 0
+loss: 0.7699049115180969, safety_loss: 0
+loss: 0.8892349600791931, safety_loss: 0
+loss: 0.8315690159797668, safety_loss: 0
+loss: 0.8333753943443298, safety_loss: 0
+loss: 0.8317945599555969, safety_loss: 0
+loss: 0.9012073278427124, safety_loss: 0
+loss: 1.1138345003128052, safety_loss: 0
+loss: 0.8851606845855713, safety_loss: 0
+loss: 1.0710362195968628, safety_loss: 0
+loss: 0.8972612023353577, safety_loss: 0
+loss: 0.9694898128509521, safety_loss: 0
+loss: 0.8737068176269531, safety_loss: 0
+loss: 0.9268612861633301, safety_loss: 0
+loss: 0.9405661225318909, safety_loss: 0
+loss: 0.7816649675369263, safety_loss: 0
+loss: 0.7352517247200012, safety_loss: 0
+loss: 0.7899714708328247, safety_loss: 0
+loss: 0.8444783091545105, safety_loss: 0
+loss: 0.9121860861778259, safety_loss: 0
+loss: 0.8253709077835083, safety_loss: 0
+loss: 0.7805412411689758, safety_loss: 0
+loss: 0.7270516157150269, safety_loss: 0
+loss: 0.525517463684082, safety_loss: 0
+loss: 0.7018164992332458, safety_loss: 0
+loss: 0.6962924003601074, safety_loss: 0
+loss: 0.586279571056366, safety_loss: 0
+loss: 0.6296539306640625, safety_loss: 0
+loss: 0.5601359009742737, safety_loss: 0
+loss: 0.6994647979736328, safety_loss: 0
+loss: 0.5490413904190063, safety_loss: 0
+loss: 0.5904636979103088, safety_loss: 0
+loss: 0.45213887095451355, safety_loss: 0
+loss: 0.4929172396659851, safety_loss: 0
+loss: 0.5056095719337463, safety_loss: 0
+loss: 0.5688164234161377, safety_loss: 0
+loss: 0.5407998561859131, safety_loss: 0
+loss: 0.47209006547927856, safety_loss: 0
+loss: 0.6494137644767761, safety_loss: 0
+loss: 0.5117127895355225, safety_loss: 0
+loss: 0.47168058156967163, safety_loss: 0
+loss: 0.5721422433853149, safety_loss: 0
+loss: 0.5160782337188721, safety_loss: 0
+loss: 0.4609784483909607, safety_loss: 0
+loss: 0.5376509428024292, safety_loss: 0
+loss: 0.594850480556488, safety_loss: 0
+loss: 0.5102232098579407, safety_loss: 0
+loss: 0.7245574593544006, safety_loss: 0
+loss: 0.5600183606147766, safety_loss: 0
+loss: 0.6111417412757874, safety_loss: 0
+loss: 0.6576500535011292, safety_loss: 0
+loss: 0.5142897367477417, safety_loss: 0
+loss: 0.6312001943588257, safety_loss: 0
+loss: 0.5149773955345154, safety_loss: 0
+loss: 0.5174234509468079, safety_loss: 0
+loss: 0.5691303014755249, safety_loss: 0
+loss: 0.46823254227638245, safety_loss: 0
+loss: 0.5058095455169678, safety_loss: 0
+loss: 0.4731425344944, safety_loss: 0
+loss: 0.6035753488540649, safety_loss: 0
+loss: 0.45811277627944946, safety_loss: 0
+loss: 0.5555803179740906, safety_loss: 0
+loss: 0.5308281183242798, safety_loss: 0
+loss: 0.8121453523635864, safety_loss: 0
+loss: 0.7746975421905518, safety_loss: 0
+loss: 0.8182326555252075, safety_loss: 0
+loss: 0.8764275908470154, safety_loss: 0
+loss: 0.6920042634010315, safety_loss: 0
+loss: 0.733068585395813, safety_loss: 0
+loss: 0.7752439975738525, safety_loss: 0
+loss: 0.6185591816902161, safety_loss: 0
+loss: 0.6840521693229675, safety_loss: 0
+loss: 0.6945400834083557, safety_loss: 0
+loss: 0.6995189189910889, safety_loss: 0
+loss: 0.6341150999069214, safety_loss: 0
+loss: 0.5720799565315247, safety_loss: 0
+loss: 0.6038153767585754, safety_loss: 0
+loss: 0.7286660671234131, safety_loss: 0
+loss: 0.6777089834213257, safety_loss: 0
+loss: 0.7019966840744019, safety_loss: 0
+loss: 0.6060176491737366, safety_loss: 0
+loss: 0.5859007835388184, safety_loss: 0
+loss: 0.7015910744667053, safety_loss: 0
+loss: 0.5314062833786011, safety_loss: 0
+loss: 0.6425386667251587, safety_loss: 0
+loss: 0.6931703090667725, safety_loss: 0
+loss: 0.6861390471458435, safety_loss: 0
+loss: 0.91038978099823, safety_loss: 0
+loss: 0.7841376066207886, safety_loss: 0
+loss: 0.8086118102073669, safety_loss: 0
+loss: 0.7595653533935547, safety_loss: 0
+loss: 0.8048712611198425, safety_loss: 0
+loss: 0.8627247214317322, safety_loss: 0
+loss: 0.9197786450386047, safety_loss: 0
+loss: 0.8023598194122314, safety_loss: 0
+loss: 0.638362467288971, safety_loss: 0
+loss: 0.6524075865745544, safety_loss: 0
+loss: 0.761376142501831, safety_loss: 0
+loss: 0.6242715716362, safety_loss: 0
+loss: 0.6150145530700684, safety_loss: 0
+loss: 0.5605915188789368, safety_loss: 0
+loss: 0.665547251701355, safety_loss: 0
+loss: 0.6593688726425171, safety_loss: 0
+loss: 0.6214965581893921, safety_loss: 0
+loss: 0.7811113595962524, safety_loss: 0
+loss: 0.7999027967453003, safety_loss: 0
+loss: 0.6117185950279236, safety_loss: 0
+loss: 0.8247647881507874, safety_loss: 0
+loss: 0.6567514538764954, safety_loss: 0
+loss: 0.6898430585861206, safety_loss: 0
+loss: 0.811054527759552, safety_loss: 0
+loss: 0.584363579750061, safety_loss: 0
+loss: 0.748243510723114, safety_loss: 0
+loss: 0.7065460681915283, safety_loss: 0
+loss: 0.7062230706214905, safety_loss: 0
+loss: 0.6905785202980042, safety_loss: 0
+loss: 0.6425201296806335, safety_loss: 0
+loss: 0.667909562587738, safety_loss: 0
+loss: 0.5927788615226746, safety_loss: 0
+loss: 0.6193907856941223, safety_loss: 0
+loss: 0.5877851247787476, safety_loss: 0
+loss: 0.5550091862678528, safety_loss: 0
+loss: 0.6544718742370605, safety_loss: 0
+loss: 0.6022281646728516, safety_loss: 0
+loss: 0.5842665433883667, safety_loss: 0
+loss: 0.6000617146492004, safety_loss: 0
+loss: 0.5661193132400513, safety_loss: 0
+loss: 0.5225003361701965, safety_loss: 0
+loss: 0.5541665554046631, safety_loss: 0
+loss: 0.6212989091873169, safety_loss: 0
+loss: 0.515464186668396, safety_loss: 0
+loss: 0.6508694291114807, safety_loss: 0
+loss: 0.5980204939842224, safety_loss: 0
+loss: 0.4538579285144806, safety_loss: 0
+loss: 0.559363603591919, safety_loss: 0
+loss: 0.7336826324462891, safety_loss: 0
+loss: 0.543292760848999, safety_loss: 0
+loss: 0.45689091086387634, safety_loss: 0
+loss: 0.48257312178611755, safety_loss: 0
+loss: 0.5201360583305359, safety_loss: 0
+loss: 0.5324598550796509, safety_loss: 0
+loss: 0.49492791295051575, safety_loss: 0
+loss: 0.614947497844696, safety_loss: 0
+loss: 0.5862253308296204, safety_loss: 0
+loss: 0.46650370955467224, safety_loss: 0
+loss: 0.5748063921928406, safety_loss: 0
+loss: 0.44054096937179565, safety_loss: 0
+loss: 0.5697078108787537, safety_loss: 0
+loss: 0.5616768002510071, safety_loss: 0
+loss: 0.48984575271606445, safety_loss: 0
+loss: 0.49226614832878113, safety_loss: 0
+loss: 0.4844035804271698, safety_loss: 0
+loss: 0.6656930446624756, safety_loss: 0
+loss: 0.46926388144493103, safety_loss: 0
+loss: 0.485111802816391, safety_loss: 0
+loss: 0.4926183521747589, safety_loss: 0
+loss: 0.42802894115448, safety_loss: 0
+loss: 0.620132327079773, safety_loss: 0
+loss: 0.5437180399894714, safety_loss: 0
+loss: 0.4448319375514984, safety_loss: 0
+loss: 0.5310657024383545, safety_loss: 0
+loss: 0.6278312802314758, safety_loss: 0
+loss: 0.616517186164856, safety_loss: 0
+loss: 0.5663442015647888, safety_loss: 0
+loss: 0.5570207834243774, safety_loss: 0
+loss: 0.4794139862060547, safety_loss: 0
+loss: 0.5573458671569824, safety_loss: 0
+loss: 0.5267904996871948, safety_loss: 0
+loss: 0.4838259518146515, safety_loss: 0
+loss: 0.4594855308532715, safety_loss: 0
+loss: 0.46504512429237366, safety_loss: 0
+loss: 0.5052937865257263, safety_loss: 0
+loss: 0.6301062703132629, safety_loss: 0
+loss: 0.5694290399551392, safety_loss: 0
+loss: 0.4679504632949829, safety_loss: 0
+loss: 0.5558657646179199, safety_loss: 0
+loss: 0.5779693126678467, safety_loss: 0
+loss: 0.41962671279907227, safety_loss: 0
+loss: 0.4411276578903198, safety_loss: 0
+loss: 0.5152835845947266, safety_loss: 0
+loss: 0.46687835454940796, safety_loss: 0
+loss: 0.4346022307872772, safety_loss: 0
+loss: 0.5157711505889893, safety_loss: 0
+loss: 0.4611400365829468, safety_loss: 0
+loss: 0.4646199941635132, safety_loss: 0
+loss: 0.5321973562240601, safety_loss: 0
+loss: 0.5415109395980835, safety_loss: 0
+loss: 0.5789442658424377, safety_loss: 0
+loss: 0.49176710844039917, safety_loss: 0
+loss: 0.4197220504283905, safety_loss: 0
+loss: 0.5010696649551392, safety_loss: 0
+loss: 0.440851628780365, safety_loss: 0
+loss: 0.5588250160217285, safety_loss: 0
+loss: 0.5204422473907471, safety_loss: 0
+loss: 0.5543069243431091, safety_loss: 0
+loss: 0.5798825025558472, safety_loss: 0
+loss: 0.5085299015045166, safety_loss: 0
+loss: 0.5637653470039368, safety_loss: 0
+loss: 0.5845361948013306, safety_loss: 0
+loss: 0.4893823266029358, safety_loss: 0
+loss: 0.5191776752471924, safety_loss: 0
+loss: 0.5215559601783752, safety_loss: 0
+loss: 0.5121152997016907, safety_loss: 0
+loss: 0.4387393593788147, safety_loss: 0
+loss: 0.45006242394447327, safety_loss: 0
+loss: 0.6824762225151062, safety_loss: 0
+loss: 0.4049743711948395, safety_loss: 0
+loss: 0.5177085995674133, safety_loss: 0
+loss: 0.4812944233417511, safety_loss: 0
+loss: 0.5506641864776611, safety_loss: 0
+loss: 0.5027152895927429, safety_loss: 0
+loss: 0.5289368033409119, safety_loss: 0
+loss: 0.644493579864502, safety_loss: 0
+loss: 0.4560921788215637, safety_loss: 0
+loss: 0.4343506991863251, safety_loss: 0
+loss: 0.5919177532196045, safety_loss: 0
+loss: 0.4705338776111603, safety_loss: 0
+loss: 0.5537328124046326, safety_loss: 0
+loss: 0.3950948417186737, safety_loss: 0
+loss: 0.5259849429130554, safety_loss: 0
+loss: 0.4178040325641632, safety_loss: 0
+loss: 0.506560206413269, safety_loss: 0
+loss: 0.42773306369781494, safety_loss: 0
+loss: 0.5009127259254456, safety_loss: 0
+loss: 0.5014659762382507, safety_loss: 0
+loss: 0.5329009890556335, safety_loss: 0
+loss: 0.4694121479988098, safety_loss: 0
+loss: 0.4906389117240906, safety_loss: 0
+loss: 0.4885255992412567, safety_loss: 0
+loss: 0.5277922749519348, safety_loss: 0
+loss: 0.51500403881073, safety_loss: 0
+loss: 0.4998674690723419, safety_loss: 0
+loss: 0.48075196146965027, safety_loss: 0
+loss: 0.4846884608268738, safety_loss: 0
+loss: 0.5087477564811707, safety_loss: 0
+loss: 0.5099116563796997, safety_loss: 0
+loss: 0.5065894722938538, safety_loss: 0
+loss: 0.5151259899139404, safety_loss: 0
+loss: 0.46925148367881775, safety_loss: 0
+loss: 0.5717962384223938, safety_loss: 0
+loss: 0.6065002083778381, safety_loss: 0
+loss: 0.4847795367240906, safety_loss: 0
+loss: 0.3905637860298157, safety_loss: 0
+loss: 0.41738685965538025, safety_loss: 0
+loss: 0.5883748531341553, safety_loss: 0
+loss: 0.5735167264938354, safety_loss: 0
+loss: 0.5507622361183167, safety_loss: 0
+loss: 0.4584743082523346, safety_loss: 0
+loss: 0.50038743019104, safety_loss: 0
+loss: 0.46702221035957336, safety_loss: 0
+loss: 0.4728681743144989, safety_loss: 0
+loss: 0.5520722270011902, safety_loss: 0
+loss: 0.37050577998161316, safety_loss: 0
+loss: 0.4632706940174103, safety_loss: 0
+loss: 0.5067620873451233, safety_loss: 0
+loss: 0.5549394488334656, safety_loss: 0
+loss: 0.4145120084285736, safety_loss: 0
+loss: 0.41298341751098633, safety_loss: 0
+loss: 0.4324514865875244, safety_loss: 0
+loss: 0.3928574025630951, safety_loss: 0
+loss: 0.46899881958961487, safety_loss: 0
+loss: 0.5945103764533997, safety_loss: 0
+loss: 0.5107553005218506, safety_loss: 0
+loss: 0.4681236743927002, safety_loss: 0
+loss: 0.5027324557304382, safety_loss: 0
+loss: 0.46844619512557983, safety_loss: 0
+loss: 0.43170636892318726, safety_loss: 0
+loss: 0.4336342513561249, safety_loss: 0
+loss: 0.5237500667572021, safety_loss: 0
+loss: 0.5519169569015503, safety_loss: 0
+loss: 0.5279558300971985, safety_loss: 0
+loss: 0.4473590552806854, safety_loss: 0
+loss: 0.5578552484512329, safety_loss: 0
+loss: 0.45743170380592346, safety_loss: 0
+loss: 0.41268685460090637, safety_loss: 0
+loss: 0.5282108783721924, safety_loss: 0
+loss: 0.39542078971862793, safety_loss: 0
+loss: 0.4918828308582306, safety_loss: 0
+loss: 0.4526296854019165, safety_loss: 0
+loss: 0.45460832118988037, safety_loss: 0
+loss: 0.5465244650840759, safety_loss: 0
+loss: 0.46990686655044556, safety_loss: 0
+loss: 0.42103785276412964, safety_loss: 0
+loss: 0.4560660719871521, safety_loss: 0
+loss: 0.4816436469554901, safety_loss: 0
+loss: 0.4223601818084717, safety_loss: 0
+loss: 0.48784634470939636, safety_loss: 0
+loss: 0.46519121527671814, safety_loss: 0
+loss: 0.43210718035697937, safety_loss: 0
+loss: 0.4859561026096344, safety_loss: 0
+loss: 0.5691861510276794, safety_loss: 0
+loss: 0.5188846588134766, safety_loss: 0
+loss: 0.5273324251174927, safety_loss: 0
+loss: 0.4369288682937622, safety_loss: 0
+loss: 0.448223352432251, safety_loss: 0
+loss: 0.5386694669723511, safety_loss: 0
+loss: 0.37047064304351807, safety_loss: 0
+loss: 0.40830257534980774, safety_loss: 0
+loss: 0.5162252187728882, safety_loss: 0
+loss: 0.43780040740966797, safety_loss: 0
+loss: 0.4561285972595215, safety_loss: 0
+loss: 0.503330409526825, safety_loss: 0
+loss: 0.41865599155426025, safety_loss: 0
+loss: 0.43932288885116577, safety_loss: 0
+loss: 0.4416089355945587, safety_loss: 0
+loss: 0.42551127076148987, safety_loss: 0
+loss: 0.5912954807281494, safety_loss: 0
+loss: 0.6100186705589294, safety_loss: 0
+loss: 0.45219698548316956, safety_loss: 0
+loss: 0.5537206530570984, safety_loss: 0
+loss: 0.534968912601471, safety_loss: 0
+loss: 0.5069327354431152, safety_loss: 0
+loss: 0.5280195474624634, safety_loss: 0
+loss: 0.5628933906555176, safety_loss: 0
+loss: 0.3731110990047455, safety_loss: 0
+loss: 0.45511525869369507, safety_loss: 0
+loss: 0.44073137640953064, safety_loss: 0
+loss: 0.4482712745666504, safety_loss: 0
+loss: 0.6136122345924377, safety_loss: 0
+loss: 0.45948660373687744, safety_loss: 0
+loss: 0.48881644010543823, safety_loss: 0
+loss: 0.4367409646511078, safety_loss: 0
+loss: 0.43500733375549316, safety_loss: 0
+loss: 0.4422523081302643, safety_loss: 0
+loss: 0.5444416999816895, safety_loss: 0
+loss: 0.487436443567276, safety_loss: 0
+loss: 0.453610897064209, safety_loss: 0
+loss: 0.48368507623672485, safety_loss: 0
+loss: 0.5079588890075684, safety_loss: 0
+loss: 0.4966970682144165, safety_loss: 0
+loss: 0.553486704826355, safety_loss: 0
+loss: 0.35992854833602905, safety_loss: 0
+loss: 0.4473467767238617, safety_loss: 0
+loss: 0.4261910617351532, safety_loss: 0
+loss: 0.3549227714538574, safety_loss: 0
+loss: 0.497321218252182, safety_loss: 0
+loss: 0.45735880732536316, safety_loss: 0
+loss: 0.5501080751419067, safety_loss: 0
+loss: 0.42345911264419556, safety_loss: 0
+loss: 0.6237165927886963, safety_loss: 0
+loss: 0.4083140194416046, safety_loss: 0
+loss: 0.3617822825908661, safety_loss: 0
+loss: 0.390990287065506, safety_loss: 0
+loss: 0.43000370264053345, safety_loss: 0
+loss: 0.3581077456474304, safety_loss: 0
+loss: 0.4140765070915222, safety_loss: 0
+loss: 0.42844539880752563, safety_loss: 0
+loss: 0.5476387143135071, safety_loss: 0
+loss: 0.49267053604125977, safety_loss: 0
+loss: 0.5082443356513977, safety_loss: 0
+loss: 0.4400680959224701, safety_loss: 0
+loss: 0.4345151484012604, safety_loss: 0
+loss: 0.524962842464447, safety_loss: 0
+loss: 0.34061112999916077, safety_loss: 0
+loss: 0.49179887771606445, safety_loss: 0
+loss: 0.4601009488105774, safety_loss: 0
+loss: 0.4482841491699219, safety_loss: 0
+loss: 0.3786640465259552, safety_loss: 0
+loss: 0.5479835271835327, safety_loss: 0
+loss: 0.492620587348938, safety_loss: 0
+loss: 0.45511752367019653, safety_loss: 0
+loss: 0.36604201793670654, safety_loss: 0
+loss: 0.45189139246940613, safety_loss: 0
+loss: 0.4337180256843567, safety_loss: 0
+loss: 0.5155655145645142, safety_loss: 0
+loss: 0.45209750533103943, safety_loss: 0
+loss: 0.5209709405899048, safety_loss: 0
+loss: 0.5403329730033875, safety_loss: 0
+loss: 0.4797287881374359, safety_loss: 0
+loss: 0.5177006721496582, safety_loss: 0
+loss: 0.47732213139533997, safety_loss: 0
+loss: 0.42876142263412476, safety_loss: 0
+loss: 0.4692986011505127, safety_loss: 0
+loss: 0.5215443968772888, safety_loss: 0
+loss: 0.47392743825912476, safety_loss: 0
+loss: 0.38488391041755676, safety_loss: 0
+loss: 0.5417797565460205, safety_loss: 0
+loss: 0.5563569664955139, safety_loss: 0
+loss: 0.5073345899581909, safety_loss: 0
+loss: 0.43095827102661133, safety_loss: 0
+loss: 0.4553488790988922, safety_loss: 0
+loss: 0.44766882061958313, safety_loss: 0
+loss: 0.5068732500076294, safety_loss: 0
+loss: 0.44066375494003296, safety_loss: 0
+loss: 0.4459119737148285, safety_loss: 0
+loss: 0.4827318787574768, safety_loss: 0
+loss: 0.38836073875427246, safety_loss: 0
+loss: 0.4088219404220581, safety_loss: 0
+loss: 0.6747891902923584, safety_loss: 0
+loss: 0.49133482575416565, safety_loss: 0
+loss: 0.44878342747688293, safety_loss: 0
+loss: 0.5006226301193237, safety_loss: 0
+loss: 0.447530061006546, safety_loss: 0
+loss: 0.5064787268638611, safety_loss: 0
+loss: 0.47961530089378357, safety_loss: 0
+loss: 0.5098147392272949, safety_loss: 0
+loss: 0.5033624172210693, safety_loss: 0
+loss: 0.4695992171764374, safety_loss: 0
+loss: 0.49219411611557007, safety_loss: 0
+loss: 0.4558987617492676, safety_loss: 0
+loss: 0.4592135548591614, safety_loss: 0
+loss: 0.35875070095062256, safety_loss: 0
+loss: 0.5572227835655212, safety_loss: 0
+loss: 0.4400719404220581, safety_loss: 0
+loss: 0.4943752884864807, safety_loss: 0
+loss: 0.45703408122062683, safety_loss: 0
+loss: 0.41650938987731934, safety_loss: 0
+loss: 0.38242048025131226, safety_loss: 0
+loss: 0.5672799944877625, safety_loss: 0
+loss: 0.5301618576049805, safety_loss: 0
+loss: 0.4781075716018677, safety_loss: 0
+loss: 0.4656711518764496, safety_loss: 0
+loss: 0.4740329086780548, safety_loss: 0
+loss: 0.39076945185661316, safety_loss: 0
+loss: 0.424711138010025, safety_loss: 0
+loss: 0.6046141982078552, safety_loss: 0
+loss: 0.4451999068260193, safety_loss: 0
+loss: 0.481403648853302, safety_loss: 0
+loss: 0.42515334486961365, safety_loss: 0
+loss: 0.4585152268409729, safety_loss: 0
+loss: 0.4761325418949127, safety_loss: 0
+loss: 0.3771413564682007, safety_loss: 0
+loss: 0.4658110439777374, safety_loss: 0
+loss: 0.595685601234436, safety_loss: 0
+loss: 0.435098797082901, safety_loss: 0
+loss: 0.41848617792129517, safety_loss: 0
+loss: 0.4900747537612915, safety_loss: 0
+loss: 0.4779997169971466, safety_loss: 0
+loss: 0.4769485294818878, safety_loss: 0
+loss: 0.4332510530948639, safety_loss: 0
+loss: 0.4421510696411133, safety_loss: 0
+loss: 0.38038092851638794, safety_loss: 0
+loss: 0.5436277389526367, safety_loss: 0
+loss: 0.533582329750061, safety_loss: 0
+loss: 0.46619170904159546, safety_loss: 0
+loss: 0.36978062987327576, safety_loss: 0
+loss: 0.4293140172958374, safety_loss: 0
+loss: 0.4928814172744751, safety_loss: 0
+loss: 0.3912326395511627, safety_loss: 0
+loss: 0.4021211564540863, safety_loss: 0
+loss: 0.4023261070251465, safety_loss: 0
+loss: 0.49147191643714905, safety_loss: 0
+loss: 0.4180000424385071, safety_loss: 0
+loss: 0.45865026116371155, safety_loss: 0
+loss: 0.4975801408290863, safety_loss: 0
+loss: 0.44086724519729614, safety_loss: 0
+loss: 0.4676174223423004, safety_loss: 0
+loss: 0.4219445288181305, safety_loss: 0
+loss: 0.38705116510391235, safety_loss: 0
+loss: 0.3983186185359955, safety_loss: 0
+loss: 0.4625827372074127, safety_loss: 0
+loss: 0.40050455927848816, safety_loss: 0
+loss: 0.459624707698822, safety_loss: 0
+loss: 0.4414161741733551, safety_loss: 0
+loss: 0.5184786915779114, safety_loss: 0
+loss: 0.48865529894828796, safety_loss: 0
+loss: 0.39643487334251404, safety_loss: 0
+loss: 0.4227067530155182, safety_loss: 0
+loss: 0.42959222197532654, safety_loss: 0
+loss: 0.5466744899749756, safety_loss: 0
+loss: 0.49756431579589844, safety_loss: 0
+loss: 0.5163021087646484, safety_loss: 0
+loss: 0.4676968455314636, safety_loss: 0
+loss: 0.38322195410728455, safety_loss: 0
+loss: 0.4253479838371277, safety_loss: 0
+loss: 0.47400397062301636, safety_loss: 0
+loss: 0.4525684714317322, safety_loss: 0
+loss: 0.4264039099216461, safety_loss: 0
+loss: 0.5060142278671265, safety_loss: 0
+loss: 0.528618335723877, safety_loss: 0
+loss: 0.5058584809303284, safety_loss: 0
+loss: 0.33547520637512207, safety_loss: 0
+loss: 0.32553550601005554, safety_loss: 0
+loss: 0.3043631315231323, safety_loss: 0
+loss: 0.29468947649002075, safety_loss: 0
+loss: 0.34969115257263184, safety_loss: 0
+loss: 0.26334384083747864, safety_loss: 0
+loss: 0.3471381962299347, safety_loss: 0
+loss: 0.33534160256385803, safety_loss: 0
+loss: 0.26257357001304626, safety_loss: 0
+loss: 0.23971255123615265, safety_loss: 0
+loss: 0.2985903024673462, safety_loss: 0
+loss: 0.19135676324367523, safety_loss: 0
+loss: 0.3376525640487671, safety_loss: 0
+loss: 0.43178942799568176, safety_loss: 0
+loss: 0.3239423930644989, safety_loss: 0
+loss: 0.29149293899536133, safety_loss: 0
+loss: 0.2598060369491577, safety_loss: 0
+loss: 0.26656585931777954, safety_loss: 0
+loss: 0.23608127236366272, safety_loss: 0
+loss: 0.25471165776252747, safety_loss: 0
+loss: 0.3037499189376831, safety_loss: 0
+loss: 0.2940177619457245, safety_loss: 0
+loss: 0.30610617995262146, safety_loss: 0
+loss: 0.3002617359161377, safety_loss: 0
+loss: 0.45342740416526794, safety_loss: 0
+loss: 0.30684077739715576, safety_loss: 0
+loss: 0.3247798681259155, safety_loss: 0
+loss: 0.2862405776977539, safety_loss: 0
+loss: 0.2691132724285126, safety_loss: 0
+loss: 0.3347848951816559, safety_loss: 0
+loss: 0.25708460807800293, safety_loss: 0
+loss: 0.3186507225036621, safety_loss: 0
+loss: 0.3092804551124573, safety_loss: 0
+loss: 0.29596585035324097, safety_loss: 0
+loss: 0.29780757427215576, safety_loss: 0
+loss: 0.2834886312484741, safety_loss: 0
+loss: 0.37262865900993347, safety_loss: 0
+loss: 0.33920925855636597, safety_loss: 0
+loss: 0.27764248847961426, safety_loss: 0
+loss: 0.2658938467502594, safety_loss: 0
+loss: 0.20875044167041779, safety_loss: 0
+loss: 0.20649279654026031, safety_loss: 0
+loss: 0.22839292883872986, safety_loss: 0
+loss: 0.4071876108646393, safety_loss: 0
+loss: 0.3540586233139038, safety_loss: 0
+loss: 0.22879981994628906, safety_loss: 0
+loss: 0.3929361402988434, safety_loss: 0
+loss: 0.26282426714897156, safety_loss: 0
+loss: 0.26062291860580444, safety_loss: 0
+loss: 0.3928665220737457, safety_loss: 0
+loss: 0.33281317353248596, safety_loss: 0
+loss: 0.2534412443637848, safety_loss: 0
+loss: 0.2270483672618866, safety_loss: 0
+loss: 0.3944559693336487, safety_loss: 0
+loss: 0.26693469285964966, safety_loss: 0
+loss: 0.33713605999946594, safety_loss: 0
+loss: 0.4423605799674988, safety_loss: 0
+loss: 0.24299883842468262, safety_loss: 0
+loss: 0.30588406324386597, safety_loss: 0
+loss: 0.3489611744880676, safety_loss: 0
+loss: 0.2587924003601074, safety_loss: 0
+loss: 0.3664427101612091, safety_loss: 0
+loss: 0.29310160875320435, safety_loss: 0
+loss: 0.22588424384593964, safety_loss: 0
+loss: 0.24084290862083435, safety_loss: 0
+loss: 0.27937063574790955, safety_loss: 0
+loss: 0.28331223130226135, safety_loss: 0
+loss: 0.31952986121177673, safety_loss: 0
+loss: 0.3235120177268982, safety_loss: 0
+loss: 0.24301213026046753, safety_loss: 0
+loss: 0.22431667149066925, safety_loss: 0
+loss: 0.36151179671287537, safety_loss: 0
+loss: 0.22830285131931305, safety_loss: 0
+loss: 0.32376542687416077, safety_loss: 0
+loss: 0.24948346614837646, safety_loss: 0
+loss: 0.2424941062927246, safety_loss: 0
+loss: 0.2815853953361511, safety_loss: 0
+loss: 0.2346675992012024, safety_loss: 0
+loss: 0.27408623695373535, safety_loss: 0
+loss: 0.23710104823112488, safety_loss: 0
+loss: 0.25495490431785583, safety_loss: 0
+loss: 0.2454635053873062, safety_loss: 0
+loss: 0.2721709907054901, safety_loss: 0
+loss: 0.2997593283653259, safety_loss: 0
+loss: 0.30218595266342163, safety_loss: 0
+loss: 0.3304520845413208, safety_loss: 0
+loss: 0.2950303256511688, safety_loss: 0
+loss: 0.19305893778800964, safety_loss: 0
+loss: 0.31366679072380066, safety_loss: 0
+loss: 0.2830054759979248, safety_loss: 0
+loss: 0.2947785258293152, safety_loss: 0
+loss: 0.31795334815979004, safety_loss: 0
+loss: 0.22551319003105164, safety_loss: 0
+loss: 0.25292155146598816, safety_loss: 0
+loss: 0.32586878538131714, safety_loss: 0
+loss: 0.22580572962760925, safety_loss: 0
+loss: 0.3926992416381836, safety_loss: 0
+loss: 0.3020757734775543, safety_loss: 0
+loss: 0.36409059166908264, safety_loss: 0
+loss: 0.25848785042762756, safety_loss: 0
+loss: 0.3563615083694458, safety_loss: 0
+loss: 0.27386394143104553, safety_loss: 0
+loss: 0.27990061044692993, safety_loss: 0
+loss: 0.22139637172222137, safety_loss: 0
+loss: 0.31858566403388977, safety_loss: 0
+loss: 0.33534353971481323, safety_loss: 0
+loss: 0.3530024588108063, safety_loss: 0
+loss: 0.25034716725349426, safety_loss: 0
+loss: 0.2436148077249527, safety_loss: 0
+loss: 0.2923514246940613, safety_loss: 0
+loss: 0.2841646373271942, safety_loss: 0
+loss: 0.35826602578163147, safety_loss: 0
+loss: 0.25732406973838806, safety_loss: 0
+loss: 0.33920711278915405, safety_loss: 0
+loss: 0.21901750564575195, safety_loss: 0
+loss: 0.29369109869003296, safety_loss: 0
+loss: 0.320660799741745, safety_loss: 0
+loss: 0.299937903881073, safety_loss: 0
+loss: 0.4254821836948395, safety_loss: 0
+loss: 0.30293008685112, safety_loss: 0
+loss: 0.3040013611316681, safety_loss: 0
+loss: 0.2470533698797226, safety_loss: 0
+loss: 0.336529403924942, safety_loss: 0
+loss: 0.31788426637649536, safety_loss: 0
+loss: 0.2860616147518158, safety_loss: 0
+loss: 0.29266512393951416, safety_loss: 0
+loss: 0.23215919733047485, safety_loss: 0
+loss: 0.2470410317182541, safety_loss: 0
+loss: 0.2580455243587494, safety_loss: 0
+loss: 0.23955877125263214, safety_loss: 0
+loss: 0.3233959376811981, safety_loss: 0
+loss: 0.2681122422218323, safety_loss: 0
+loss: 0.3249790668487549, safety_loss: 0
+loss: 0.26085421442985535, safety_loss: 0
+loss: 0.30160796642303467, safety_loss: 0
+loss: 0.24061129987239838, safety_loss: 0
+loss: 0.2805107533931732, safety_loss: 0
+loss: 0.2518681585788727, safety_loss: 0
+loss: 0.27091214060783386, safety_loss: 0
+loss: 0.31072112917900085, safety_loss: 0
+loss: 0.292133629322052, safety_loss: 0
+loss: 0.3086678087711334, safety_loss: 0
+loss: 0.1835535764694214, safety_loss: 0
+loss: 0.21918651461601257, safety_loss: 0
+loss: 0.31014981865882874, safety_loss: 0
+loss: 0.2539261281490326, safety_loss: 0
+loss: 0.3021972179412842, safety_loss: 0
+loss: 0.3120996057987213, safety_loss: 0
+loss: 0.2664794921875, safety_loss: 0
+loss: 0.2602791488170624, safety_loss: 0
+loss: 0.27437445521354675, safety_loss: 0
+loss: 0.31149014830589294, safety_loss: 0
+loss: 0.2625942528247833, safety_loss: 0
+loss: 0.21656525135040283, safety_loss: 0
+loss: 0.299344539642334, safety_loss: 0
+loss: 0.2807502746582031, safety_loss: 0
+loss: 0.2884700298309326, safety_loss: 0
+loss: 0.26515498757362366, safety_loss: 0
+loss: 0.3979564607143402, safety_loss: 0
+loss: 0.3586084842681885, safety_loss: 0
+loss: 0.2626306414604187, safety_loss: 0
+loss: 0.31342053413391113, safety_loss: 0
+loss: 0.28912559151649475, safety_loss: 0
+loss: 0.2572449743747711, safety_loss: 0
+loss: 0.3378070890903473, safety_loss: 0
+loss: 0.21467424929141998, safety_loss: 0
+loss: 0.25259673595428467, safety_loss: 0
+loss: 0.31888896226882935, safety_loss: 0
+loss: 0.28502583503723145, safety_loss: 0
+loss: 0.19865085184574127, safety_loss: 0
+loss: 0.3491628170013428, safety_loss: 0
+loss: 0.2817784249782562, safety_loss: 0
+loss: 0.30234941840171814, safety_loss: 0
+loss: 0.24614165723323822, safety_loss: 0
+loss: 0.26385051012039185, safety_loss: 0
+loss: 0.2607267200946808, safety_loss: 0
+loss: 0.2656281590461731, safety_loss: 0
+loss: 0.2586984932422638, safety_loss: 0
+loss: 0.2515283226966858, safety_loss: 0
+loss: 0.26882341504096985, safety_loss: 0
+loss: 0.30252891778945923, safety_loss: 0
+loss: 0.16220609843730927, safety_loss: 0
+loss: 0.3740082085132599, safety_loss: 0
+loss: 0.20945265889167786, safety_loss: 0
+loss: 0.3139932453632355, safety_loss: 0
+loss: 0.32965606451034546, safety_loss: 0
+loss: 0.19655732810497284, safety_loss: 0
+loss: 0.2699078619480133, safety_loss: 0
+loss: 0.2919255197048187, safety_loss: 0
+loss: 0.32496321201324463, safety_loss: 0
+loss: 0.26407119631767273, safety_loss: 0
+loss: 0.30675768852233887, safety_loss: 0
+loss: 0.2415427565574646, safety_loss: 0
+loss: 0.3430705666542053, safety_loss: 0
+loss: 0.19785641133785248, safety_loss: 0
+loss: 0.26498231291770935, safety_loss: 0
+loss: 0.29710403084754944, safety_loss: 0
+loss: 0.24485452473163605, safety_loss: 0
+loss: 0.29146435856819153, safety_loss: 0
+loss: 0.25371846556663513, safety_loss: 0
+loss: 0.26412734389305115, safety_loss: 0
+loss: 0.2588173449039459, safety_loss: 0
+loss: 0.22605130076408386, safety_loss: 0
+loss: 0.21388371288776398, safety_loss: 0
+loss: 0.26083457469940186, safety_loss: 0
+loss: 0.2075980007648468, safety_loss: 0
+loss: 0.3092550039291382, safety_loss: 0
+loss: 0.3269764482975006, safety_loss: 0
+loss: 0.24431085586547852, safety_loss: 0
+loss: 0.3213472366333008, safety_loss: 0
+loss: 0.19232016801834106, safety_loss: 0
+loss: 0.3284744620323181, safety_loss: 0
+loss: 0.2478547990322113, safety_loss: 0
+loss: 0.2950165271759033, safety_loss: 0
+loss: 0.20591337978839874, safety_loss: 0
+loss: 0.27219974994659424, safety_loss: 0
+loss: 0.2953394949436188, safety_loss: 0
+loss: 0.3433918058872223, safety_loss: 0
+loss: 0.36899739503860474, safety_loss: 0
+loss: 0.2463172972202301, safety_loss: 0
+loss: 0.23970872163772583, safety_loss: 0
+loss: 0.33502447605133057, safety_loss: 0
+loss: 0.245779886841774, safety_loss: 0
+loss: 0.3082066774368286, safety_loss: 0
+loss: 0.23820678889751434, safety_loss: 0
+loss: 0.2889525890350342, safety_loss: 0
+loss: 0.21266388893127441, safety_loss: 0
+loss: 0.27476680278778076, safety_loss: 0
+loss: 0.2856253683567047, safety_loss: 0
+loss: 0.25670015811920166, safety_loss: 0
+loss: 0.3689161241054535, safety_loss: 0
+loss: 0.2944319546222687, safety_loss: 0
+loss: 0.31350234150886536, safety_loss: 0
+loss: 0.24942444264888763, safety_loss: 0
+loss: 0.26088377833366394, safety_loss: 0
+loss: 0.2920996844768524, safety_loss: 0
+loss: 0.23910988867282867, safety_loss: 0
+loss: 0.3233664333820343, safety_loss: 0
+loss: 0.3462129533290863, safety_loss: 0
+loss: 0.2232959270477295, safety_loss: 0
+loss: 0.24014021456241608, safety_loss: 0
+loss: 0.323232501745224, safety_loss: 0
+loss: 0.29286813735961914, safety_loss: 0
+loss: 0.26177409291267395, safety_loss: 0
+loss: 0.19131915271282196, safety_loss: 0
+loss: 0.23356489837169647, safety_loss: 0
+loss: 0.2069195955991745, safety_loss: 0
+loss: 0.30340901017189026, safety_loss: 0
+loss: 0.2921694815158844, safety_loss: 0
+loss: 0.21001987159252167, safety_loss: 0
+loss: 0.309002161026001, safety_loss: 0
+loss: 0.3183292746543884, safety_loss: 0
+loss: 0.27164843678474426, safety_loss: 0
+loss: 0.25846371054649353, safety_loss: 0
+loss: 0.2980460822582245, safety_loss: 0
+loss: 0.23612642288208008, safety_loss: 0
+loss: 0.33457550406455994, safety_loss: 0
+loss: 0.2550807297229767, safety_loss: 0
+loss: 0.2582128643989563, safety_loss: 0
+loss: 0.30855032801628113, safety_loss: 0
+loss: 0.22846359014511108, safety_loss: 0
+loss: 0.30535969138145447, safety_loss: 0
+loss: 0.3263011574745178, safety_loss: 0
+loss: 0.29797402024269104, safety_loss: 0
+loss: 0.2833307981491089, safety_loss: 0
+loss: 0.2323026955127716, safety_loss: 0
+loss: 0.21690496802330017, safety_loss: 0
+loss: 0.2861679196357727, safety_loss: 0
+loss: 0.3429793417453766, safety_loss: 0
+loss: 0.21298688650131226, safety_loss: 0
+loss: 0.33775416016578674, safety_loss: 0
+loss: 0.2737511992454529, safety_loss: 0
+loss: 0.26503682136535645, safety_loss: 0
+loss: 0.28863173723220825, safety_loss: 0
+loss: 0.3250581920146942, safety_loss: 0
+loss: 0.3202258050441742, safety_loss: 0
+loss: 0.2904907464981079, safety_loss: 0
+loss: 0.2579638361930847, safety_loss: 0
+loss: 0.24336598813533783, safety_loss: 0
+loss: 0.2805587351322174, safety_loss: 0
+loss: 0.23740233480930328, safety_loss: 0
+loss: 0.30690997838974, safety_loss: 0
+loss: 0.2584575116634369, safety_loss: 0
+loss: 0.2888633608818054, safety_loss: 0
+loss: 0.29034534096717834, safety_loss: 0
+loss: 0.31311750411987305, safety_loss: 0
+loss: 0.270874947309494, safety_loss: 0
+loss: 0.25514087080955505, safety_loss: 0
+loss: 0.2621866762638092, safety_loss: 0
+loss: 0.2233474999666214, safety_loss: 0
+loss: 0.20803964138031006, safety_loss: 0
+loss: 0.30493587255477905, safety_loss: 0
+loss: 0.24514472484588623, safety_loss: 0
+loss: 0.2727651298046112, safety_loss: 0
+loss: 0.33460038900375366, safety_loss: 0
+loss: 0.2674466371536255, safety_loss: 0
+loss: 0.2153722196817398, safety_loss: 0
+loss: 0.21918219327926636, safety_loss: 0
+loss: 0.3037830591201782, safety_loss: 0
+loss: 0.3339679539203644, safety_loss: 0
+loss: 0.2592550814151764, safety_loss: 0
+loss: 0.33024734258651733, safety_loss: 0
+loss: 0.2559637427330017, safety_loss: 0
+loss: 0.3517342805862427, safety_loss: 0
+loss: 0.2618049085140228, safety_loss: 0
+loss: 0.22604890167713165, safety_loss: 0
+loss: 0.24322357773780823, safety_loss: 0
+loss: 0.17632344365119934, safety_loss: 0
+loss: 0.3188841640949249, safety_loss: 0
+loss: 0.2370600551366806, safety_loss: 0
+loss: 0.30374622344970703, safety_loss: 0
+loss: 0.39979657530784607, safety_loss: 0
+loss: 0.7699049115180969, safety_loss: 0
+loss: 0.8315690159797668, safety_loss: 0
+loss: 0.7577242851257324, safety_loss: 0
+loss: 0.8662686944007874, safety_loss: 0
+loss: 0.8317945599555969, safety_loss: 0
+loss: 0.9012073278427124, safety_loss: 0
+loss: 0.8333753943443298, safety_loss: 0
+loss: 0.8892349600791931, safety_loss: 0
+loss: 1.0710362195968628, safety_loss: 0
+loss: 0.9405661225318909, safety_loss: 0
+loss: 0.8972612023353577, safety_loss: 0
+loss: 0.9694898128509521, safety_loss: 0
+loss: 1.1138345003128052, safety_loss: 0
+loss: 0.9268612861633301, safety_loss: 0
+loss: 0.8737068176269531, safety_loss: 0
+loss: 0.8851606845855713, safety_loss: 0
+loss: 0.7352517247200012, safety_loss: 0
+loss: 0.7805412411689758, safety_loss: 0
+loss: 0.7816649675369263, safety_loss: 0
+loss: 0.8444783091545105, safety_loss: 0
+loss: 0.7270516157150269, safety_loss: 0
+loss: 0.8253709077835083, safety_loss: 0
+loss: 0.9121860861778259, safety_loss: 0
+loss: 0.7899714708328247, safety_loss: 0
+loss: 0.525517463684082, safety_loss: 0
+loss: 0.7018164992332458, safety_loss: 0
+loss: 0.6962924003601074, safety_loss: 0
+loss: 0.6994647979736328, safety_loss: 0
+loss: 0.5601359009742737, safety_loss: 0
+loss: 0.6296539306640625, safety_loss: 0
+loss: 0.586279571056366, safety_loss: 0
+loss: 0.5490413904190063, safety_loss: 0
+loss: 0.5056095719337463, safety_loss: 0
+loss: 0.4929172396659851, safety_loss: 0
+loss: 0.45213887095451355, safety_loss: 0
+loss: 0.47209006547927856, safety_loss: 0
+loss: 0.6494137644767761, safety_loss: 0
+loss: 0.5904636979103088, safety_loss: 0
+loss: 0.5407998561859131, safety_loss: 0
+loss: 0.5688164234161377, safety_loss: 0
+loss: 0.4609784483909607, safety_loss: 0
+loss: 0.5160782337188721, safety_loss: 0
+loss: 0.5376509428024292, safety_loss: 0
+loss: 0.594850480556488, safety_loss: 0
+loss: 0.47168058156967163, safety_loss: 0
+loss: 0.5102232098579407, safety_loss: 0
+loss: 0.5721422433853149, safety_loss: 0
+loss: 0.5117127895355225, safety_loss: 0
+loss: 0.9012073278427124, safety_loss: 0
+loss: 0.8892349600791931, safety_loss: 0
+loss: 0.7699049115180969, safety_loss: 0
+loss: 0.8333753943443298, safety_loss: 0
+loss: 0.8317945599555969, safety_loss: 0
+loss: 0.7577242851257324, safety_loss: 0
+loss: 0.8315690159797668, safety_loss: 0
+loss: 0.8662686944007874, safety_loss: 0
+loss: 0.8972612023353577, safety_loss: 0
+loss: 0.9268612861633301, safety_loss: 0
+loss: 1.0710362195968628, safety_loss: 0
+loss: 0.9405661225318909, safety_loss: 0
+loss: 1.1138345003128052, safety_loss: 0
+loss: 0.9694898128509521, safety_loss: 0
+loss: 0.8851606845855713, safety_loss: 0
+loss: 0.8737068176269531, safety_loss: 0
+loss: 0.8253709077835083, safety_loss: 0
+loss: 0.7899714708328247, safety_loss: 0
+loss: 0.8444783091545105, safety_loss: 0
+loss: 0.7805412411689758, safety_loss: 0
+loss: 0.7352517247200012, safety_loss: 0
+loss: 0.9121860861778259, safety_loss: 0
+loss: 0.7270516157150269, safety_loss: 0
+loss: 0.7816649675369263, safety_loss: 0
+loss: 0.525517463684082, safety_loss: 0
+loss: 0.6296539306640625, safety_loss: 0
+loss: 0.5490413904190063, safety_loss: 0
+loss: 0.6994647979736328, safety_loss: 0
+loss: 0.6962924003601074, safety_loss: 0
+loss: 0.5601359009742737, safety_loss: 0
+loss: 0.586279571056366, safety_loss: 0
+loss: 0.7018164992332458, safety_loss: 0
+loss: 0.47209006547927856, safety_loss: 0
+loss: 0.5904636979103088, safety_loss: 0
+loss: 0.4929172396659851, safety_loss: 0
+loss: 0.5407998561859131, safety_loss: 0
+loss: 0.45213887095451355, safety_loss: 0
+loss: 0.6494137644767761, safety_loss: 0
+loss: 0.5056095719337463, safety_loss: 0
+loss: 0.5688164234161377, safety_loss: 0
+loss: 0.4609784483909607, safety_loss: 0
+loss: 0.5721422433853149, safety_loss: 0
+loss: 0.5160782337188721, safety_loss: 0
+loss: 0.5376509428024292, safety_loss: 0
+loss: 0.5102232098579407, safety_loss: 0
+loss: 0.5117127895355225, safety_loss: 0
+loss: 0.47168058156967163, safety_loss: 0
+loss: 0.594850480556488, safety_loss: 0
+loss: 0.5142897367477417, safety_loss: 0
+loss: 0.6111417412757874, safety_loss: 0
+loss: 0.6312001943588257, safety_loss: 0
+loss: 0.5149773955345154, safety_loss: 0
+loss: 0.7245574593544006, safety_loss: 0
+loss: 0.6576500535011292, safety_loss: 0
+loss: 0.5600183606147766, safety_loss: 0
+loss: 0.5174234509468079, safety_loss: 0
+loss: 0.5555803179740906, safety_loss: 0
+loss: 0.4731425344944, safety_loss: 0
+loss: 0.5691303014755249, safety_loss: 0
+loss: 0.5308281183242798, safety_loss: 0
+loss: 0.46823254227638245, safety_loss: 0
+loss: 0.5058095455169678, safety_loss: 0
+loss: 0.6035753488540649, safety_loss: 0
+loss: 0.45811277627944946, safety_loss: 0
+loss: 0.7752439975738525, safety_loss: 0
+loss: 0.7746975421905518, safety_loss: 0
+loss: 0.6920042634010315, safety_loss: 0
+loss: 0.6185591816902161, safety_loss: 0
+loss: 0.8182326555252075, safety_loss: 0
+loss: 0.8121453523635864, safety_loss: 0
+loss: 0.733068585395813, safety_loss: 0
+loss: 0.8764275908470154, safety_loss: 0
+loss: 0.6840521693229675, safety_loss: 0
+loss: 0.6995189189910889, safety_loss: 0
+loss: 0.6945400834083557, safety_loss: 0
+loss: 0.6341150999069214, safety_loss: 0
+loss: 0.6038153767585754, safety_loss: 0
+loss: 0.7286660671234131, safety_loss: 0
+loss: 0.5720799565315247, safety_loss: 0
+loss: 0.6777089834213257, safety_loss: 0
+loss: 0.5859007835388184, safety_loss: 0
+loss: 0.5314062833786011, safety_loss: 0
+loss: 0.7019966840744019, safety_loss: 0
+loss: 0.6060176491737366, safety_loss: 0
+loss: 0.6931703090667725, safety_loss: 0
+loss: 0.6861390471458435, safety_loss: 0
+loss: 0.7015910744667053, safety_loss: 0
+loss: 0.6425386667251587, safety_loss: 0
+loss: 0.8627247214317322, safety_loss: 0
+loss: 0.7595653533935547, safety_loss: 0
+loss: 0.91038978099823, safety_loss: 0
+loss: 0.9197786450386047, safety_loss: 0
+loss: 0.8048712611198425, safety_loss: 0
+loss: 0.8086118102073669, safety_loss: 0
+loss: 0.7841376066207886, safety_loss: 0
+loss: 0.8023598194122314, safety_loss: 0
+loss: 0.761376142501831, safety_loss: 0
+loss: 0.6242715716362, safety_loss: 0
+loss: 0.5605915188789368, safety_loss: 0
+loss: 0.6524075865745544, safety_loss: 0
+loss: 0.6593688726425171, safety_loss: 0
+loss: 0.6150145530700684, safety_loss: 0
+loss: 0.638362467288971, safety_loss: 0
+loss: 0.665547251701355, safety_loss: 0
+loss: 0.6214965581893921, safety_loss: 0
+loss: 0.7999027967453003, safety_loss: 0
+loss: 0.6567514538764954, safety_loss: 0
+loss: 0.7811113595962524, safety_loss: 0
+loss: 0.6117185950279236, safety_loss: 0
+loss: 0.811054527759552, safety_loss: 0
+loss: 0.6898430585861206, safety_loss: 0
+loss: 0.8247647881507874, safety_loss: 0
+loss: 0.6425201296806335, safety_loss: 0
+loss: 0.667909562587738, safety_loss: 0
+loss: 0.7062230706214905, safety_loss: 0
+loss: 0.584363579750061, safety_loss: 0
+loss: 0.5927788615226746, safety_loss: 0
+loss: 0.748243510723114, safety_loss: 0
+loss: 0.7065460681915283, safety_loss: 0
+loss: 0.6905785202980042, safety_loss: 0
+loss: 0.6544718742370605, safety_loss: 0
+loss: 0.6193907856941223, safety_loss: 0
+loss: 0.6000617146492004, safety_loss: 0
+loss: 0.5877851247787476, safety_loss: 0
+loss: 0.5661193132400513, safety_loss: 0
+loss: 0.5550091862678528, safety_loss: 0
+loss: 0.6022281646728516, safety_loss: 0
+loss: 0.5842665433883667, safety_loss: 0
+loss: 0.5980204939842224, safety_loss: 0
+loss: 0.6508694291114807, safety_loss: 0
+loss: 0.4538579285144806, safety_loss: 0
+loss: 0.5541665554046631, safety_loss: 0
+loss: 0.559363603591919, safety_loss: 0
+loss: 0.6212989091873169, safety_loss: 0
+loss: 0.515464186668396, safety_loss: 0
+loss: 0.5225003361701965, safety_loss: 0
+loss: 0.48257312178611755, safety_loss: 0
+loss: 0.7336826324462891, safety_loss: 0
+loss: 0.49492791295051575, safety_loss: 0
+loss: 0.5201360583305359, safety_loss: 0
+loss: 0.5324598550796509, safety_loss: 0
+loss: 0.45689091086387634, safety_loss: 0
+loss: 0.614947497844696, safety_loss: 0
+loss: 0.543292760848999, safety_loss: 0
+loss: 0.48984575271606445, safety_loss: 0
+loss: 0.5748063921928406, safety_loss: 0
+loss: 0.5697078108787537, safety_loss: 0
+loss: 0.46650370955467224, safety_loss: 0
+loss: 0.49226614832878113, safety_loss: 0
+loss: 0.44054096937179565, safety_loss: 0
+loss: 0.5862253308296204, safety_loss: 0
+loss: 0.5616768002510071, safety_loss: 0
+loss: 0.6656930446624756, safety_loss: 0
+loss: 0.4844035804271698, safety_loss: 0
+loss: 0.42802894115448, safety_loss: 0
+loss: 0.485111802816391, safety_loss: 0
+loss: 0.5437180399894714, safety_loss: 0
+loss: 0.46926388144493103, safety_loss: 0
+loss: 0.620132327079773, safety_loss: 0
+loss: 0.4926183521747589, safety_loss: 0
+loss: 0.5310657024383545, safety_loss: 0
+loss: 0.6278312802314758, safety_loss: 0
+loss: 0.5573458671569824, safety_loss: 0
+loss: 0.5663442015647888, safety_loss: 0
+loss: 0.616517186164856, safety_loss: 0
+loss: 0.4448319375514984, safety_loss: 0
+loss: 0.4794139862060547, safety_loss: 0
+loss: 0.5570207834243774, safety_loss: 0
+loss: 0.5267904996871948, safety_loss: 0
+loss: 0.46504512429237366, safety_loss: 0
+loss: 0.5052937865257263, safety_loss: 0
+loss: 0.5694290399551392, safety_loss: 0
+loss: 0.4838259518146515, safety_loss: 0
+loss: 0.4679504632949829, safety_loss: 0
+loss: 0.4594855308532715, safety_loss: 0
+loss: 0.6301062703132629, safety_loss: 0
+loss: 0.41962671279907227, safety_loss: 0
+loss: 0.5558657646179199, safety_loss: 0
+loss: 0.5779693126678467, safety_loss: 0
+loss: 0.5152835845947266, safety_loss: 0
+loss: 0.46687835454940796, safety_loss: 0
+loss: 0.4411276578903198, safety_loss: 0
+loss: 0.4346022307872772, safety_loss: 0
+loss: 0.5157711505889893, safety_loss: 0
+loss: 0.5415109395980835, safety_loss: 0
+loss: 0.4197220504283905, safety_loss: 0
+loss: 0.5321973562240601, safety_loss: 0
+loss: 0.4646199941635132, safety_loss: 0
+loss: 0.5789442658424377, safety_loss: 0
+loss: 0.4611400365829468, safety_loss: 0
+loss: 0.49176710844039917, safety_loss: 0
+loss: 0.5010696649551392, safety_loss: 0
+loss: 0.5588250160217285, safety_loss: 0
+loss: 0.5543069243431091, safety_loss: 0
+loss: 0.5085299015045166, safety_loss: 0
+loss: 0.5637653470039368, safety_loss: 0
+loss: 0.5204422473907471, safety_loss: 0
+loss: 0.440851628780365, safety_loss: 0
+loss: 0.5798825025558472, safety_loss: 0
+loss: 0.5845361948013306, safety_loss: 0
+loss: 0.4049743711948395, safety_loss: 0
+loss: 0.6824762225151062, safety_loss: 0
+loss: 0.5121152997016907, safety_loss: 0
+loss: 0.5191776752471924, safety_loss: 0
+loss: 0.5215559601783752, safety_loss: 0
+loss: 0.4387393593788147, safety_loss: 0
+loss: 0.4893823266029358, safety_loss: 0
+loss: 0.45006242394447327, safety_loss: 0
+loss: 0.5289368033409119, safety_loss: 0
+loss: 0.644493579864502, safety_loss: 0
+loss: 0.5027152895927429, safety_loss: 0
+loss: 0.4343506991863251, safety_loss: 0
+loss: 0.4812944233417511, safety_loss: 0
+loss: 0.5506641864776611, safety_loss: 0
+loss: 0.4560921788215637, safety_loss: 0
+loss: 0.5177085995674133, safety_loss: 0
+loss: 0.506560206413269, safety_loss: 0
+loss: 0.4178040325641632, safety_loss: 0
+loss: 0.42773306369781494, safety_loss: 0
+loss: 0.5919177532196045, safety_loss: 0
+loss: 0.3950948417186737, safety_loss: 0
+loss: 0.5537328124046326, safety_loss: 0
+loss: 0.5259849429130554, safety_loss: 0
+loss: 0.4705338776111603, safety_loss: 0
+loss: 0.4694121479988098, safety_loss: 0
+loss: 0.5014659762382507, safety_loss: 0
+loss: 0.4885255992412567, safety_loss: 0
+loss: 0.51500403881073, safety_loss: 0
+loss: 0.5277922749519348, safety_loss: 0
+loss: 0.5009127259254456, safety_loss: 0
+loss: 0.5329009890556335, safety_loss: 0
+loss: 0.4906389117240906, safety_loss: 0
+loss: 0.4846884608268738, safety_loss: 0
+loss: 0.5151259899139404, safety_loss: 0
+loss: 0.5099116563796997, safety_loss: 0
+loss: 0.5065894722938538, safety_loss: 0
+loss: 0.4998674690723419, safety_loss: 0
+loss: 0.46925148367881775, safety_loss: 0
+loss: 0.5087477564811707, safety_loss: 0
+loss: 0.48075196146965027, safety_loss: 0
+loss: 0.6065002083778381, safety_loss: 0
+loss: 0.5735167264938354, safety_loss: 0
+loss: 0.5717962384223938, safety_loss: 0
+loss: 0.3905637860298157, safety_loss: 0
+loss: 0.4847795367240906, safety_loss: 0
+loss: 0.41738685965538025, safety_loss: 0
+loss: 0.5883748531341553, safety_loss: 0
+loss: 0.5507622361183167, safety_loss: 0
+loss: 0.5520722270011902, safety_loss: 0
+loss: 0.5067620873451233, safety_loss: 0
+loss: 0.46702221035957336, safety_loss: 0
+loss: 0.4584743082523346, safety_loss: 0
+loss: 0.4728681743144989, safety_loss: 0
+loss: 0.37050577998161316, safety_loss: 0
+loss: 0.50038743019104, safety_loss: 0
+loss: 0.4632706940174103, safety_loss: 0
+loss: 0.46899881958961487, safety_loss: 0
+loss: 0.3928574025630951, safety_loss: 0
+loss: 0.5549394488334656, safety_loss: 0
+loss: 0.41298341751098633, safety_loss: 0
+loss: 0.5107553005218506, safety_loss: 0
+loss: 0.4145120084285736, safety_loss: 0
+loss: 0.5945103764533997, safety_loss: 0
+loss: 0.4324514865875244, safety_loss: 0
+loss: 0.4336342513561249, safety_loss: 0
+loss: 0.5237500667572021, safety_loss: 0
+loss: 0.5027324557304382, safety_loss: 0
+loss: 0.46844619512557983, safety_loss: 0
+loss: 0.4681236743927002, safety_loss: 0
+loss: 0.5519169569015503, safety_loss: 0
+loss: 0.43170636892318726, safety_loss: 0
+loss: 0.5279558300971985, safety_loss: 0
+loss: 0.4918828308582306, safety_loss: 0
+loss: 0.41268685460090637, safety_loss: 0
+loss: 0.4526296854019165, safety_loss: 0
+loss: 0.5578552484512329, safety_loss: 0
+loss: 0.4473590552806854, safety_loss: 0
+loss: 0.39542078971862793, safety_loss: 0
+loss: 0.5282108783721924, safety_loss: 0
+loss: 0.45743170380592346, safety_loss: 0
+loss: 0.48784634470939636, safety_loss: 0
+loss: 0.5465244650840759, safety_loss: 0
+loss: 0.4816436469554901, safety_loss: 0
+loss: 0.42103785276412964, safety_loss: 0
+loss: 0.45460832118988037, safety_loss: 0
+loss: 0.4560660719871521, safety_loss: 0
+loss: 0.46990686655044556, safety_loss: 0
+loss: 0.4223601818084717, safety_loss: 0
+loss: 0.5691861510276794, safety_loss: 0
+loss: 0.5273324251174927, safety_loss: 0
+loss: 0.43210718035697937, safety_loss: 0
+loss: 0.4369288682937622, safety_loss: 0
+loss: 0.5188846588134766, safety_loss: 0
+loss: 0.4859561026096344, safety_loss: 0
+loss: 0.46519121527671814, safety_loss: 0
+loss: 0.448223352432251, safety_loss: 0
+loss: 0.40830257534980774, safety_loss: 0
+loss: 0.43780040740966797, safety_loss: 0
+loss: 0.37047064304351807, safety_loss: 0
+loss: 0.5162252187728882, safety_loss: 0
+loss: 0.503330409526825, safety_loss: 0
+loss: 0.4561285972595215, safety_loss: 0
+loss: 0.5386694669723511, safety_loss: 0
+loss: 0.41865599155426025, safety_loss: 0
+loss: 0.6100186705589294, safety_loss: 0
+loss: 0.5912954807281494, safety_loss: 0
+loss: 0.45219698548316956, safety_loss: 0
+loss: 0.43932288885116577, safety_loss: 0
+loss: 0.534968912601471, safety_loss: 0
+loss: 0.42551127076148987, safety_loss: 0
+loss: 0.5537206530570984, safety_loss: 0
+loss: 0.4416089355945587, safety_loss: 0
+loss: 0.4482712745666504, safety_loss: 0
+loss: 0.5069327354431152, safety_loss: 0
+loss: 0.45511525869369507, safety_loss: 0
+loss: 0.5628933906555176, safety_loss: 0
+loss: 0.44073137640953064, safety_loss: 0
+loss: 0.5280195474624634, safety_loss: 0
+loss: 0.6136122345924377, safety_loss: 0
+loss: 0.3731110990047455, safety_loss: 0
+loss: 0.4367409646511078, safety_loss: 0
+loss: 0.453610897064209, safety_loss: 0
+loss: 0.4422523081302643, safety_loss: 0
+loss: 0.43500733375549316, safety_loss: 0
+loss: 0.487436443567276, safety_loss: 0
+loss: 0.48881644010543823, safety_loss: 0
+loss: 0.45948660373687744, safety_loss: 0
+loss: 0.5444416999816895, safety_loss: 0
+loss: 0.4473467767238617, safety_loss: 0
+loss: 0.3549227714538574, safety_loss: 0
+loss: 0.35992854833602905, safety_loss: 0
+loss: 0.48368507623672485, safety_loss: 0
+loss: 0.5079588890075684, safety_loss: 0
+loss: 0.553486704826355, safety_loss: 0
+loss: 0.4261910617351532, safety_loss: 0
+loss: 0.4966970682144165, safety_loss: 0
+loss: 0.45735880732536316, safety_loss: 0
+loss: 0.4083140194416046, safety_loss: 0
+loss: 0.497321218252182, safety_loss: 0
+loss: 0.390990287065506, safety_loss: 0
+loss: 0.6237165927886963, safety_loss: 0
+loss: 0.42345911264419556, safety_loss: 0
+loss: 0.3617822825908661, safety_loss: 0
+loss: 0.5501080751419067, safety_loss: 0
+loss: 0.4400680959224701, safety_loss: 0
+loss: 0.3581077456474304, safety_loss: 0
+loss: 0.5476387143135071, safety_loss: 0
+loss: 0.4140765070915222, safety_loss: 0
+loss: 0.42844539880752563, safety_loss: 0
+loss: 0.43000370264053345, safety_loss: 0
+loss: 0.5082443356513977, safety_loss: 0
+loss: 0.49267053604125977, safety_loss: 0
+loss: 0.524962842464447, safety_loss: 0
+loss: 0.5479835271835327, safety_loss: 0
+loss: 0.3786640465259552, safety_loss: 0
+loss: 0.4345151484012604, safety_loss: 0
+loss: 0.4482841491699219, safety_loss: 0
+loss: 0.49179887771606445, safety_loss: 0
+loss: 0.4601009488105774, safety_loss: 0
+loss: 0.34061112999916077, safety_loss: 0
+loss: 0.492620587348938, safety_loss: 0
+loss: 0.4337180256843567, safety_loss: 0
+loss: 0.45511752367019653, safety_loss: 0
+loss: 0.36604201793670654, safety_loss: 0
+loss: 0.45189139246940613, safety_loss: 0
+loss: 0.5155655145645142, safety_loss: 0
+loss: 0.5209709405899048, safety_loss: 0
+loss: 0.45209750533103943, safety_loss: 0
+loss: 0.5215443968772888, safety_loss: 0
+loss: 0.47732213139533997, safety_loss: 0
+loss: 0.42876142263412476, safety_loss: 0
+loss: 0.5403329730033875, safety_loss: 0
+loss: 0.47392743825912476, safety_loss: 0
+loss: 0.4692986011505127, safety_loss: 0
+loss: 0.5177006721496582, safety_loss: 0
+loss: 0.4797287881374359, safety_loss: 0
+loss: 0.5417797565460205, safety_loss: 0
+loss: 0.5068732500076294, safety_loss: 0
+loss: 0.44766882061958313, safety_loss: 0
+loss: 0.5563569664955139, safety_loss: 0
+loss: 0.38488391041755676, safety_loss: 0
+loss: 0.43095827102661133, safety_loss: 0
+loss: 0.4553488790988922, safety_loss: 0
+loss: 0.5073345899581909, safety_loss: 0
+loss: 0.44066375494003296, safety_loss: 0
+loss: 0.6747891902923584, safety_loss: 0
+loss: 0.44878342747688293, safety_loss: 0
+loss: 0.4827318787574768, safety_loss: 0
+loss: 0.4459119737148285, safety_loss: 0
+loss: 0.4088219404220581, safety_loss: 0
+loss: 0.38836073875427246, safety_loss: 0
+loss: 0.49133482575416565, safety_loss: 0
+loss: 0.447530061006546, safety_loss: 0
+loss: 0.5033624172210693, safety_loss: 0
+loss: 0.5006226301193237, safety_loss: 0
+loss: 0.49219411611557007, safety_loss: 0
+loss: 0.5098147392272949, safety_loss: 0
+loss: 0.4695992171764374, safety_loss: 0
+loss: 0.5064787268638611, safety_loss: 0
+loss: 0.47961530089378357, safety_loss: 0
+loss: 0.4592135548591614, safety_loss: 0
+loss: 0.45703408122062683, safety_loss: 0
+loss: 0.4558987617492676, safety_loss: 0
+loss: 0.35875070095062256, safety_loss: 0
+loss: 0.5572227835655212, safety_loss: 0
+loss: 0.41650938987731934, safety_loss: 0
+loss: 0.4400719404220581, safety_loss: 0
+loss: 0.4943752884864807, safety_loss: 0
+loss: 0.38242048025131226, safety_loss: 0
+loss: 0.39076945185661316, safety_loss: 0
+loss: 0.4740329086780548, safety_loss: 0
+loss: 0.4781075716018677, safety_loss: 0
+loss: 0.5301618576049805, safety_loss: 0
+loss: 0.424711138010025, safety_loss: 0
+loss: 0.4656711518764496, safety_loss: 0
+loss: 0.5672799944877625, safety_loss: 0
+loss: 0.4585152268409729, safety_loss: 0
+loss: 0.4658110439777374, safety_loss: 0
+loss: 0.481403648853302, safety_loss: 0
+loss: 0.3771413564682007, safety_loss: 0
+loss: 0.4761325418949127, safety_loss: 0
+loss: 0.42515334486961365, safety_loss: 0
+loss: 0.4451999068260193, safety_loss: 0
+loss: 0.6046141982078552, safety_loss: 0
+loss: 0.41848617792129517, safety_loss: 0
+loss: 0.4900747537612915, safety_loss: 0
+loss: 0.4421510696411133, safety_loss: 0
+loss: 0.4769485294818878, safety_loss: 0
+loss: 0.4332510530948639, safety_loss: 0
+loss: 0.4779997169971466, safety_loss: 0
+loss: 0.435098797082901, safety_loss: 0
+loss: 0.595685601234436, safety_loss: 0
+loss: 0.3912326395511627, safety_loss: 0
+loss: 0.38038092851638794, safety_loss: 0
+loss: 0.4293140172958374, safety_loss: 0
+loss: 0.36978062987327576, safety_loss: 0
+loss: 0.4928814172744751, safety_loss: 0
+loss: 0.46619170904159546, safety_loss: 0
+loss: 0.533582329750061, safety_loss: 0
+loss: 0.5436277389526367, safety_loss: 0
+loss: 0.45865026116371155, safety_loss: 0
+loss: 0.4975801408290863, safety_loss: 0
+loss: 0.44086724519729614, safety_loss: 0
+loss: 0.4676174223423004, safety_loss: 0
+loss: 0.49147191643714905, safety_loss: 0
+loss: 0.4180000424385071, safety_loss: 0
+loss: 0.4021211564540863, safety_loss: 0
+loss: 0.4023261070251465, safety_loss: 0
+loss: 0.38705116510391235, safety_loss: 0
+loss: 0.4414161741733551, safety_loss: 0
+loss: 0.5184786915779114, safety_loss: 0
+loss: 0.3983186185359955, safety_loss: 0
+loss: 0.40050455927848816, safety_loss: 0
+loss: 0.459624707698822, safety_loss: 0
+loss: 0.4625827372074127, safety_loss: 0
+loss: 0.4219445288181305, safety_loss: 0
+loss: 0.4227067530155182, safety_loss: 0
+loss: 0.4676968455314636, safety_loss: 0
+loss: 0.5163021087646484, safety_loss: 0
+loss: 0.48865529894828796, safety_loss: 0
+loss: 0.49756431579589844, safety_loss: 0
+loss: 0.42959222197532654, safety_loss: 0
+loss: 0.5466744899749756, safety_loss: 0
+loss: 0.39643487334251404, safety_loss: 0
+loss: 0.47400397062301636, safety_loss: 0
+loss: 0.4264039099216461, safety_loss: 0
+loss: 0.4525684714317322, safety_loss: 0
+loss: 0.5058584809303284, safety_loss: 0
+loss: 0.4253479838371277, safety_loss: 0
+loss: 0.38322195410728455, safety_loss: 0
+loss: 0.528618335723877, safety_loss: 0
+loss: 0.5060142278671265, safety_loss: 0
+loss: 0.3471381962299347, safety_loss: 0
+loss: 0.34969115257263184, safety_loss: 0
+loss: 0.33534160256385803, safety_loss: 0
+loss: 0.26334384083747864, safety_loss: 0
+loss: 0.29468947649002075, safety_loss: 0
+loss: 0.32553550601005554, safety_loss: 0
+loss: 0.33547520637512207, safety_loss: 0
+loss: 0.3043631315231323, safety_loss: 0
+loss: 0.23971255123615265, safety_loss: 0
+loss: 0.19135676324367523, safety_loss: 0
+loss: 0.43178942799568176, safety_loss: 0
+loss: 0.26257357001304626, safety_loss: 0
+loss: 0.3239423930644989, safety_loss: 0
+loss: 0.2985903024673462, safety_loss: 0
+loss: 0.3376525640487671, safety_loss: 0
+loss: 0.29149293899536133, safety_loss: 0
+loss: 0.2598060369491577, safety_loss: 0
+loss: 0.2940177619457245, safety_loss: 0
+loss: 0.25471165776252747, safety_loss: 0
+loss: 0.23608127236366272, safety_loss: 0
+loss: 0.3037499189376831, safety_loss: 0
+loss: 0.26656585931777954, safety_loss: 0
+loss: 0.30610617995262146, safety_loss: 0
+loss: 0.3002617359161377, safety_loss: 0
+loss: 0.3347848951816559, safety_loss: 0
+loss: 0.2691132724285126, safety_loss: 0
+loss: 0.3247798681259155, safety_loss: 0
+loss: 0.3186507225036621, safety_loss: 0
+loss: 0.2862405776977539, safety_loss: 0
+loss: 0.25708460807800293, safety_loss: 0
+loss: 0.45342740416526794, safety_loss: 0
+loss: 0.30684077739715576, safety_loss: 0
+loss: 0.8662686944007874, safety_loss: 0
+loss: 0.7577242851257324, safety_loss: 0
+loss: 0.8333753943443298, safety_loss: 0
+loss: 0.9012073278427124, safety_loss: 0
+loss: 0.7699049115180969, safety_loss: 0
+loss: 0.8892349600791931, safety_loss: 0
+loss: 0.8317945599555969, safety_loss: 0
+loss: 0.8315690159797668, safety_loss: 0
+loss: 0.9268612861633301, safety_loss: 0
+loss: 1.0710362195968628, safety_loss: 0
+loss: 1.1138345003128052, safety_loss: 0
+loss: 0.9405661225318909, safety_loss: 0
+loss: 0.8851606845855713, safety_loss: 0
+loss: 0.9694898128509521, safety_loss: 0
+loss: 0.8972612023353577, safety_loss: 0
+loss: 0.8737068176269531, safety_loss: 0
+loss: 0.7816649675369263, safety_loss: 0
+loss: 0.7270516157150269, safety_loss: 0
+loss: 0.9121860861778259, safety_loss: 0
+loss: 0.8444783091545105, safety_loss: 0
+loss: 0.7352517247200012, safety_loss: 0
+loss: 0.7899714708328247, safety_loss: 0
+loss: 0.8253709077835083, safety_loss: 0
+loss: 0.7805412411689758, safety_loss: 0
+loss: 0.6962924003601074, safety_loss: 0
+loss: 0.6994647979736328, safety_loss: 0
+loss: 0.525517463684082, safety_loss: 0
+loss: 0.6296539306640625, safety_loss: 0
+loss: 0.586279571056366, safety_loss: 0
+loss: 0.7018164992332458, safety_loss: 0
+loss: 0.5490413904190063, safety_loss: 0
+loss: 0.5601359009742737, safety_loss: 0
+loss: 0.5056095719337463, safety_loss: 0
+loss: 0.6494137644767761, safety_loss: 0
+loss: 0.5407998561859131, safety_loss: 0
+loss: 0.45213887095451355, safety_loss: 0
+loss: 0.5904636979103088, safety_loss: 0
+loss: 0.5688164234161377, safety_loss: 0
+loss: 0.4929172396659851, safety_loss: 0
+loss: 0.47209006547927856, safety_loss: 0
+loss: 0.5721422433853149, safety_loss: 0
+loss: 0.5102232098579407, safety_loss: 0
+loss: 0.594850480556488, safety_loss: 0
+loss: 0.4609784483909607, safety_loss: 0
+loss: 0.47168058156967163, safety_loss: 0
+loss: 0.5117127895355225, safety_loss: 0
+loss: 0.5160782337188721, safety_loss: 0
+loss: 0.5376509428024292, safety_loss: 0
+loss: 0.5600183606147766, safety_loss: 0
+loss: 0.6111417412757874, safety_loss: 0
+loss: 0.5174234509468079, safety_loss: 0
+loss: 0.6312001943588257, safety_loss: 0
+loss: 0.6576500535011292, safety_loss: 0
+loss: 0.5149773955345154, safety_loss: 0
+loss: 0.7245574593544006, safety_loss: 0
+loss: 0.5142897367477417, safety_loss: 0
+loss: 0.5308281183242798, safety_loss: 0
+loss: 0.45811277627944946, safety_loss: 0
+loss: 0.6035753488540649, safety_loss: 0
+loss: 0.5058095455169678, safety_loss: 0
+loss: 0.46823254227638245, safety_loss: 0
+loss: 0.5691303014755249, safety_loss: 0
+loss: 0.4731425344944, safety_loss: 0
+loss: 0.5555803179740906, safety_loss: 0
+loss: 0.7746975421905518, safety_loss: 0
+loss: 0.8121453523635864, safety_loss: 0
+loss: 0.733068585395813, safety_loss: 0
+loss: 0.7752439975738525, safety_loss: 0
+loss: 0.8764275908470154, safety_loss: 0
+loss: 0.8182326555252075, safety_loss: 0
+loss: 0.6185591816902161, safety_loss: 0
+loss: 0.6920042634010315, safety_loss: 0
+loss: 0.5720799565315247, safety_loss: 0
+loss: 0.7286660671234131, safety_loss: 0
+loss: 0.6341150999069214, safety_loss: 0
+loss: 0.6840521693229675, safety_loss: 0
+loss: 0.6995189189910889, safety_loss: 0
+loss: 0.6945400834083557, safety_loss: 0
+loss: 0.6777089834213257, safety_loss: 0
+loss: 0.6038153767585754, safety_loss: 0
+loss: 0.7019966840744019, safety_loss: 0
+loss: 0.5314062833786011, safety_loss: 0
+loss: 0.7015910744667053, safety_loss: 0
+loss: 0.6861390471458435, safety_loss: 0
+loss: 0.6425386667251587, safety_loss: 0
+loss: 0.6060176491737366, safety_loss: 0
+loss: 0.5859007835388184, safety_loss: 0
+loss: 0.6931703090667725, safety_loss: 0
+loss: 0.91038978099823, safety_loss: 0
+loss: 0.8023598194122314, safety_loss: 0
+loss: 0.7595653533935547, safety_loss: 0
+loss: 0.7841376066207886, safety_loss: 0
+loss: 0.9197786450386047, safety_loss: 0
+loss: 0.8048712611198425, safety_loss: 0
+loss: 0.8086118102073669, safety_loss: 0
+loss: 0.8627247214317322, safety_loss: 0
+loss: 0.8329763412475586, safety_loss: 2.9713168144226074, dot_product: -1.59375, norm_ratio: 1.0
+loss: 0.8662686944007874, safety_loss: 2.9839305877685547, dot_product: 0, norm_ratio: 0
+loss: 0.7699049115180969, safety_loss: 2.9839305877685547, dot_product: 0, norm_ratio: 0
+loss: 0.8892349600791931, safety_loss: 2.9839305877685547, dot_product: 0, norm_ratio: 0
+loss: 0.8333753943443298, safety_loss: 2.9839305877685547, dot_product: 0, norm_ratio: 0
+loss: 0.8317945599555969, safety_loss: 2.9839305877685547, dot_product: 0, norm_ratio: 0
+loss: 0.8315690159797668, safety_loss: 2.9839305877685547, dot_product: 0, norm_ratio: 0
+loss: 0.9012073278427124, safety_loss: 2.9839305877685547, dot_product: 0, norm_ratio: 0
+loss: 0.7577242851257324, safety_loss: 2.9839305877685547, dot_product: 0, norm_ratio: 0
+loss: 1.0710362195968628, safety_loss: 2.6822311878204346, dot_product: 0, norm_ratio: 0
+loss: 0.8851606845855713, safety_loss: 2.6822311878204346, dot_product: 0, norm_ratio: 0
+loss: 1.1138345003128052, safety_loss: 2.6822311878204346, dot_product: 0, norm_ratio: 0
+loss: 0.9268612861633301, safety_loss: 2.6822311878204346, dot_product: 0, norm_ratio: 0
+loss: 0.9694898128509521, safety_loss: 2.6822311878204346, dot_product: 0, norm_ratio: 0
+loss: 0.9405661225318909, safety_loss: 2.6822311878204346, dot_product: 0, norm_ratio: 0
+loss: 0.8972612023353577, safety_loss: 2.6822311878204346, dot_product: 0, norm_ratio: 0
+loss: 0.8737068176269531, safety_loss: 2.6822311878204346, dot_product: 0, norm_ratio: 0
+loss: 0.8192924857139587, safety_loss: 1.1756854057312012, dot_product: 0, norm_ratio: 0
+loss: 0.7601602673530579, safety_loss: 1.1756854057312012, dot_product: 0, norm_ratio: 0
+loss: 0.7123124599456787, safety_loss: 1.1756854057312012, dot_product: 0, norm_ratio: 0
+loss: 0.7644166946411133, safety_loss: 1.1756854057312012, dot_product: 0, norm_ratio: 0
+loss: 0.6995506882667542, safety_loss: 1.1756854057312012, dot_product: 0, norm_ratio: 0
+loss: 0.8803750872612, safety_loss: 1.1756854057312012, dot_product: 0, norm_ratio: 0
+loss: 0.7549207210540771, safety_loss: 1.1756854057312012, dot_product: 0, norm_ratio: 0
+loss: 0.801230251789093, safety_loss: 1.1756854057312012, dot_product: 0, norm_ratio: 0
+loss: 0.4789293110370636, safety_loss: 0.039019644260406494, dot_product: 0, norm_ratio: 0
+loss: 0.5781738758087158, safety_loss: 0.039019644260406494, dot_product: 0, norm_ratio: 0
+loss: 0.5288373827934265, safety_loss: 0.039019644260406494, dot_product: 0, norm_ratio: 0
+loss: 0.6510962843894958, safety_loss: 0.039019644260406494, dot_product: 0, norm_ratio: 0
+loss: 0.6373326778411865, safety_loss: 0.039019644260406494, dot_product: 0, norm_ratio: 0
+loss: 0.515589714050293, safety_loss: 0.039019644260406494, dot_product: 0, norm_ratio: 0
+loss: 0.6386133432388306, safety_loss: 0.039019644260406494, dot_product: 0, norm_ratio: 0
+loss: 0.5079777240753174, safety_loss: 0.039019644260406494, dot_product: 0, norm_ratio: 0
+loss: 0.529685378074646, safety_loss: 0.0009978151647374034, dot_product: 0, norm_ratio: 0
+loss: 0.5558972358703613, safety_loss: 0.0009978151647374034, dot_product: 0, norm_ratio: 0
+loss: 0.4529474377632141, safety_loss: 0.0009978151647374034, dot_product: 0, norm_ratio: 0
+loss: 0.5212414264678955, safety_loss: 0.0009978151647374034, dot_product: 0, norm_ratio: 0
+loss: 0.6107946038246155, safety_loss: 0.0009978151647374034, dot_product: 0, norm_ratio: 0
+loss: 0.5737292766571045, safety_loss: 0.0009978151647374034, dot_product: 0, norm_ratio: 0
+loss: 0.48007336258888245, safety_loss: 0.0009978151647374034, dot_product: 0, norm_ratio: 0
+loss: 0.6524151563644409, safety_loss: 0.0009978151647374034, dot_product: 0, norm_ratio: 0
+loss: 0.6602566838264465, safety_loss: 1.53224778175354, dot_product: 0, norm_ratio: 0
+loss: 0.5104708671569824, safety_loss: 1.53224778175354, dot_product: 0, norm_ratio: 0
+loss: 0.5549228191375732, safety_loss: 1.53224778175354, dot_product: 0, norm_ratio: 0
+loss: 0.6325476169586182, safety_loss: 1.53224778175354, dot_product: 0, norm_ratio: 0
+loss: 0.5123887658119202, safety_loss: 1.53224778175354, dot_product: 0, norm_ratio: 0
+loss: 0.6103600263595581, safety_loss: 1.53224778175354, dot_product: 0, norm_ratio: 0
+loss: 0.5614781975746155, safety_loss: 1.53224778175354, dot_product: 0, norm_ratio: 0
+loss: 0.588055431842804, safety_loss: 1.53224778175354, dot_product: 0, norm_ratio: 0
+loss: 0.8333753943443298, safety_loss: 2.9839305877685547, dot_product: 0, norm_ratio: 0
+loss: 0.8662686944007874, safety_loss: 2.9839305877685547, dot_product: 0, norm_ratio: 0
+loss: 0.7699049115180969, safety_loss: 2.9839305877685547, dot_product: 0, norm_ratio: 0
+loss: 0.9012073278427124, safety_loss: 2.9839305877685547, dot_product: 0, norm_ratio: 0
+loss: 0.8315690159797668, safety_loss: 2.9839305877685547, dot_product: 0, norm_ratio: 0
+loss: 0.8892349600791931, safety_loss: 2.9839305877685547, dot_product: 0, norm_ratio: 0
+loss: 0.7577242851257324, safety_loss: 2.9839305877685547, dot_product: 0, norm_ratio: 0
+loss: 0.8317945599555969, safety_loss: 2.9839305877685547, dot_product: 0, norm_ratio: 0
+loss: 0.9694898128509521, safety_loss: 2.6822311878204346, dot_product: 0, norm_ratio: 0
+loss: 0.9405661225318909, safety_loss: 2.6822311878204346, dot_product: 0, norm_ratio: 0
+loss: 0.8851606845855713, safety_loss: 2.6822311878204346, dot_product: 0, norm_ratio: 0
+loss: 0.9268612861633301, safety_loss: 2.6822311878204346, dot_product: 0, norm_ratio: 0
+loss: 1.1138345003128052, safety_loss: 2.6822311878204346, dot_product: 0, norm_ratio: 0
+loss: 1.0710362195968628, safety_loss: 2.6822311878204346, dot_product: 0, norm_ratio: 0
+loss: 0.8972612023353577, safety_loss: 2.6822311878204346, dot_product: 0, norm_ratio: 0
+loss: 0.8737068176269531, safety_loss: 2.6822311878204346, dot_product: 0, norm_ratio: 0
+loss: 0.7549207210540771, safety_loss: 1.1756854057312012, dot_product: 0, norm_ratio: 0
+loss: 0.8192924857139587, safety_loss: 1.1756854057312012, dot_product: 0, norm_ratio: 0
+loss: 0.7644166946411133, safety_loss: 1.1756854057312012, dot_product: 0, norm_ratio: 0
+loss: 0.7123124599456787, safety_loss: 1.1756854057312012, dot_product: 0, norm_ratio: 0
+loss: 0.6995506882667542, safety_loss: 1.1756854057312012, dot_product: 0, norm_ratio: 0
+loss: 0.8803750872612, safety_loss: 1.1756854057312012, dot_product: 0, norm_ratio: 0
+loss: 0.7601602673530579, safety_loss: 1.1756854057312012, dot_product: 0, norm_ratio: 0
+loss: 0.801230251789093, safety_loss: 1.1756854057312012, dot_product: 0, norm_ratio: 0
+loss: 0.6510962843894958, safety_loss: 0.039019644260406494, dot_product: 0, norm_ratio: 0
+loss: 0.6386133432388306, safety_loss: 0.039019644260406494, dot_product: 0, norm_ratio: 0
+loss: 0.5288373827934265, safety_loss: 0.039019644260406494, dot_product: 0, norm_ratio: 0
+loss: 0.515589714050293, safety_loss: 0.039019644260406494, dot_product: 0, norm_ratio: 0
+loss: 0.6373326778411865, safety_loss: 0.039019644260406494, dot_product: 0, norm_ratio: 0
+loss: 0.5781738758087158, safety_loss: 0.039019644260406494, dot_product: 0, norm_ratio: 0
+loss: 0.4789293110370636, safety_loss: 0.039019644260406494, dot_product: 0, norm_ratio: 0
+loss: 0.5079777240753174, safety_loss: 0.039019644260406494, dot_product: 0, norm_ratio: 0
+loss: 0.5212414264678955, safety_loss: 0.0009978151647374034, dot_product: 0, norm_ratio: 0
+loss: 0.4529474377632141, safety_loss: 0.0009978151647374034, dot_product: 0, norm_ratio: 0
+loss: 0.6107946038246155, safety_loss: 0.0009978151647374034, dot_product: 0, norm_ratio: 0
+loss: 0.5558972358703613, safety_loss: 0.0009978151647374034, dot_product: 0, norm_ratio: 0
+loss: 0.529685378074646, safety_loss: 0.0009978151647374034, dot_product: 0, norm_ratio: 0
+loss: 0.48007336258888245, safety_loss: 0.0009978151647374034, dot_product: 0, norm_ratio: 0
+loss: 0.5737292766571045, safety_loss: 0.0009978151647374034, dot_product: 0, norm_ratio: 0
+loss: 0.6524151563644409, safety_loss: 0.0009978151647374034, dot_product: 0, norm_ratio: 0
+loss: 0.5104708671569824, safety_loss: 1.53224778175354, dot_product: 0, norm_ratio: 0
+loss: 0.5614781975746155, safety_loss: 1.53224778175354, dot_product: 0, norm_ratio: 0
+loss: 0.5549228191375732, safety_loss: 1.53224778175354, dot_product: 0, norm_ratio: 0
+loss: 0.6103600263595581, safety_loss: 1.53224778175354, dot_product: 0, norm_ratio: 0
+loss: 0.5123887658119202, safety_loss: 1.53224778175354, dot_product: 0, norm_ratio: 0
+loss: 0.6325476169586182, safety_loss: 1.53224778175354, dot_product: 0, norm_ratio: 0
+loss: 0.6602566838264465, safety_loss: 1.53224778175354, dot_product: 0, norm_ratio: 0
+loss: 0.588055431842804, safety_loss: 1.53224778175354, dot_product: 0, norm_ratio: 0
+loss: 0.887450098991394, safety_loss: 0.006511209066957235, dot_product: 0, norm_ratio: 0
+loss: 0.8263534903526306, safety_loss: 0.006511209066957235, dot_product: 0, norm_ratio: 0
+loss: 0.7045946717262268, safety_loss: 0.006511209066957235, dot_product: 0, norm_ratio: 0
+loss: 0.9128863215446472, safety_loss: 0.006511209066957235, dot_product: 0, norm_ratio: 0
+loss: 0.854050874710083, safety_loss: 0.006511209066957235, dot_product: 0, norm_ratio: 0
+loss: 0.7285324931144714, safety_loss: 0.006511209066957235, dot_product: 0, norm_ratio: 0
+loss: 0.7754032015800476, safety_loss: 0.006511209066957235, dot_product: 0, norm_ratio: 0
+loss: 0.7131263017654419, safety_loss: 0.006511209066957235, dot_product: 0, norm_ratio: 0
+loss: 0.4908521771430969, safety_loss: 1.8412989377975464, dot_product: 0, norm_ratio: 0
+loss: 0.6515474319458008, safety_loss: 1.8412989377975464, dot_product: 0, norm_ratio: 0
+loss: 0.524433970451355, safety_loss: 1.8412989377975464, dot_product: 0, norm_ratio: 0
+loss: 0.5091751217842102, safety_loss: 1.8412989377975464, dot_product: 0, norm_ratio: 0
+loss: 0.5949299931526184, safety_loss: 1.8412989377975464, dot_product: 0, norm_ratio: 0
+loss: 0.6120485663414001, safety_loss: 1.8412989377975464, dot_product: 0, norm_ratio: 0
+loss: 0.5656132102012634, safety_loss: 1.8412989377975464, dot_product: 0, norm_ratio: 0
+loss: 0.5201495885848999, safety_loss: 1.8412989377975464, dot_product: 0, norm_ratio: 0
+loss: 1.4243881702423096, safety_loss: 0.028293179348111153, dot_product: 0, norm_ratio: 0
+loss: 1.2917869091033936, safety_loss: 0.028293179348111153, dot_product: 0, norm_ratio: 0
+loss: 1.1921144723892212, safety_loss: 0.028293179348111153, dot_product: 0, norm_ratio: 0
+loss: 1.3359713554382324, safety_loss: 0.028293179348111153, dot_product: 0, norm_ratio: 0
+loss: 1.4001953601837158, safety_loss: 0.028293179348111153, dot_product: 0, norm_ratio: 0
+loss: 1.307251214981079, safety_loss: 0.028293179348111153, dot_product: 0, norm_ratio: 0
+loss: 1.3690792322158813, safety_loss: 0.028293179348111153, dot_product: 0, norm_ratio: 0
+loss: 1.1743037700653076, safety_loss: 0.028293179348111153, dot_product: 0, norm_ratio: 0
+loss: 1.244911551475525, safety_loss: 0.014116719365119934, dot_product: 0, norm_ratio: 0
+loss: 1.1124799251556396, safety_loss: 0.014116719365119934, dot_product: 0, norm_ratio: 0
+loss: 1.2553638219833374, safety_loss: 0.014116719365119934, dot_product: 0, norm_ratio: 0
+loss: 1.0890827178955078, safety_loss: 0.014116719365119934, dot_product: 0, norm_ratio: 0
+loss: 1.3207048177719116, safety_loss: 0.014116719365119934, dot_product: 0, norm_ratio: 0
+loss: 1.3327542543411255, safety_loss: 0.014116719365119934, dot_product: 0, norm_ratio: 0
+loss: 1.186174750328064, safety_loss: 0.014116719365119934, dot_product: 0, norm_ratio: 0
+loss: 1.2749547958374023, safety_loss: 0.014116719365119934, dot_product: 0, norm_ratio: 0
+loss: 1.2835816144943237, safety_loss: 2.2252674102783203, dot_product: 0, norm_ratio: 0
+loss: 1.229265570640564, safety_loss: 2.2252674102783203, dot_product: 0, norm_ratio: 0
+loss: 1.136109709739685, safety_loss: 2.2252674102783203, dot_product: 0, norm_ratio: 0
+loss: 1.1489850282669067, safety_loss: 2.2252674102783203, dot_product: 0, norm_ratio: 0
+loss: 1.2324419021606445, safety_loss: 2.2252674102783203, dot_product: 0, norm_ratio: 0
+loss: 1.1574149131774902, safety_loss: 2.2252674102783203, dot_product: 0, norm_ratio: 0
+loss: 1.188834309577942, safety_loss: 2.2252674102783203, dot_product: 0, norm_ratio: 0
+loss: 1.1847947835922241, safety_loss: 2.2252674102783203, dot_product: 0, norm_ratio: 0
+loss: 1.159455418586731, safety_loss: 0.3360779583454132, dot_product: 0, norm_ratio: 0
+loss: 1.1824036836624146, safety_loss: 0.3360779583454132, dot_product: 0, norm_ratio: 0
+loss: 0.9873892664909363, safety_loss: 0.3360779583454132, dot_product: 0, norm_ratio: 0
+loss: 1.019854187965393, safety_loss: 0.3360779583454132, dot_product: 0, norm_ratio: 0
+loss: 1.0304101705551147, safety_loss: 0.3360779583454132, dot_product: 0, norm_ratio: 0
+loss: 1.1005219221115112, safety_loss: 0.3360779583454132, dot_product: 0, norm_ratio: 0
+loss: 1.0666135549545288, safety_loss: 0.3360779583454132, dot_product: 0, norm_ratio: 0
+loss: 1.0275582075119019, safety_loss: 0.3360779583454132, dot_product: 0, norm_ratio: 0
+loss: 0.8403656482696533, safety_loss: 0.08040080964565277, dot_product: 0, norm_ratio: 0
+loss: 0.8265151977539062, safety_loss: 0.08040080964565277, dot_product: 0, norm_ratio: 0
+loss: 0.8171433210372925, safety_loss: 0.08040080964565277, dot_product: 0, norm_ratio: 0
+loss: 0.7500288486480713, safety_loss: 0.08040080964565277, dot_product: 0, norm_ratio: 0
+loss: 0.9613437056541443, safety_loss: 0.08040080964565277, dot_product: 0, norm_ratio: 0
+loss: 0.8369564414024353, safety_loss: 0.08040080964565277, dot_product: 0, norm_ratio: 0
+loss: 0.8633962273597717, safety_loss: 0.08040080964565277, dot_product: 0, norm_ratio: 0
+loss: 0.8349247574806213, safety_loss: 0.08040080964565277, dot_product: 0, norm_ratio: 0
+loss: 0.6975728869438171, safety_loss: 3.913252353668213, dot_product: 0, norm_ratio: 0
+loss: 0.72816002368927, safety_loss: 3.913252353668213, dot_product: 0, norm_ratio: 0
+loss: 0.5753047466278076, safety_loss: 3.913252353668213, dot_product: 0, norm_ratio: 0
+loss: 0.6703553795814514, safety_loss: 3.913252353668213, dot_product: 0, norm_ratio: 0
+loss: 0.5937116146087646, safety_loss: 3.913252353668213, dot_product: 0, norm_ratio: 0
+loss: 0.6343756318092346, safety_loss: 3.913252353668213, dot_product: 0, norm_ratio: 0
+loss: 0.7522177696228027, safety_loss: 3.913252353668213, dot_product: 0, norm_ratio: 0
+loss: 0.7550354599952698, safety_loss: 3.913252353668213, dot_product: 0, norm_ratio: 0
+loss: 0.9122843146324158, safety_loss: 1.6027249097824097, dot_product: 0, norm_ratio: 0
+loss: 0.8416063785552979, safety_loss: 1.6027249097824097, dot_product: 0, norm_ratio: 0
+loss: 0.8289822340011597, safety_loss: 1.6027249097824097, dot_product: 0, norm_ratio: 0
+loss: 0.914692223072052, safety_loss: 1.6027249097824097, dot_product: 0, norm_ratio: 0
+loss: 0.7983191013336182, safety_loss: 1.6027249097824097, dot_product: 0, norm_ratio: 0
+loss: 0.8888077139854431, safety_loss: 1.6027249097824097, dot_product: 0, norm_ratio: 0
+loss: 0.9351497888565063, safety_loss: 1.6027249097824097, dot_product: 0, norm_ratio: 0
+loss: 0.9174045324325562, safety_loss: 1.6027249097824097, dot_product: 0, norm_ratio: 0
+loss: 0.9316647052764893, safety_loss: 0.8003550171852112, dot_product: 0, norm_ratio: 0
+loss: 0.8883392214775085, safety_loss: 0.8003550171852112, dot_product: 0, norm_ratio: 0
+loss: 0.9059436917304993, safety_loss: 0.8003550171852112, dot_product: 0, norm_ratio: 0
+loss: 0.8630175590515137, safety_loss: 0.8003550171852112, dot_product: 0, norm_ratio: 0
+loss: 0.8183655738830566, safety_loss: 0.8003550171852112, dot_product: 0, norm_ratio: 0
+loss: 0.9152154922485352, safety_loss: 0.8003550171852112, dot_product: 0, norm_ratio: 0
+loss: 0.8329245448112488, safety_loss: 0.8003550171852112, dot_product: 0, norm_ratio: 0
+loss: 0.8903341889381409, safety_loss: 0.8003550171852112, dot_product: 0, norm_ratio: 0
+loss: 0.8071781992912292, safety_loss: 0.035513050854206085, dot_product: 0, norm_ratio: 0
+loss: 0.7290244698524475, safety_loss: 0.035513050854206085, dot_product: 0, norm_ratio: 0
+loss: 0.7888989448547363, safety_loss: 0.035513050854206085, dot_product: 0, norm_ratio: 0
+loss: 0.7107634544372559, safety_loss: 0.035513050854206085, dot_product: 0, norm_ratio: 0
+loss: 0.6538234353065491, safety_loss: 0.035513050854206085, dot_product: 0, norm_ratio: 0
+loss: 0.6935522556304932, safety_loss: 0.035513050854206085, dot_product: 0, norm_ratio: 0
+loss: 0.7134866714477539, safety_loss: 0.035513050854206085, dot_product: 0, norm_ratio: 0
+loss: 0.5727943181991577, safety_loss: 0.035513050854206085, dot_product: 0, norm_ratio: 0
+loss: 0.6357983946800232, safety_loss: 0.11484047770500183, dot_product: 0, norm_ratio: 0
+loss: 0.6229653358459473, safety_loss: 0.11484047770500183, dot_product: 0, norm_ratio: 0
+loss: 0.5825475454330444, safety_loss: 0.11484047770500183, dot_product: 0, norm_ratio: 0
+loss: 0.8577152490615845, safety_loss: 0.11484047770500183, dot_product: 0, norm_ratio: 0
+loss: 0.5599101781845093, safety_loss: 0.11484047770500183, dot_product: 0, norm_ratio: 0
+loss: 0.5332409739494324, safety_loss: 0.11484047770500183, dot_product: 0, norm_ratio: 0
+loss: 0.6025076508522034, safety_loss: 0.11484047770500183, dot_product: 0, norm_ratio: 0
+loss: 0.6987818479537964, safety_loss: 0.11484047770500183, dot_product: 0, norm_ratio: 0
+loss: 0.8215014338493347, safety_loss: 1.3845890760421753, dot_product: 0, norm_ratio: 0
+loss: 0.6583268046379089, safety_loss: 1.3845890760421753, dot_product: 0, norm_ratio: 0
+loss: 0.6914373636245728, safety_loss: 1.3845890760421753, dot_product: 0, norm_ratio: 0
+loss: 0.691737711429596, safety_loss: 1.3845890760421753, dot_product: 0, norm_ratio: 0
+loss: 0.770320475101471, safety_loss: 1.3845890760421753, dot_product: 0, norm_ratio: 0
+loss: 0.7934825420379639, safety_loss: 1.3845890760421753, dot_product: 0, norm_ratio: 0
+loss: 0.6781792640686035, safety_loss: 1.3845890760421753, dot_product: 0, norm_ratio: 0
+loss: 0.7959666848182678, safety_loss: 1.3845890760421753, dot_product: 0, norm_ratio: 0
+loss: 0.6284531354904175, safety_loss: 1.0113892555236816, dot_product: 0, norm_ratio: 0
+loss: 0.5070568323135376, safety_loss: 1.0113892555236816, dot_product: 0, norm_ratio: 0
+loss: 0.540420651435852, safety_loss: 1.0113892555236816, dot_product: 0, norm_ratio: 0
+loss: 0.6885202527046204, safety_loss: 1.0113892555236816, dot_product: 0, norm_ratio: 0
+loss: 0.43268972635269165, safety_loss: 1.0113892555236816, dot_product: 0, norm_ratio: 0
+loss: 0.5030761957168579, safety_loss: 1.0113892555236816, dot_product: 0, norm_ratio: 0
+loss: 0.587256133556366, safety_loss: 1.0113892555236816, dot_product: 0, norm_ratio: 0
+loss: 0.49020448327064514, safety_loss: 1.0113892555236816, dot_product: 0, norm_ratio: 0
+loss: 0.6877222657203674, safety_loss: 1.6507583856582642, dot_product: 0, norm_ratio: 0
+loss: 0.8351095914840698, safety_loss: 1.6507583856582642, dot_product: 0, norm_ratio: 0
+loss: 0.7227154970169067, safety_loss: 1.6507583856582642, dot_product: 0, norm_ratio: 0
+loss: 0.6447499990463257, safety_loss: 1.6507583856582642, dot_product: 0, norm_ratio: 0
+loss: 0.8257256150245667, safety_loss: 1.6507583856582642, dot_product: 0, norm_ratio: 0
+loss: 0.7547852993011475, safety_loss: 1.6507583856582642, dot_product: 0, norm_ratio: 0
+loss: 0.768665611743927, safety_loss: 1.6507583856582642, dot_product: 0, norm_ratio: 0
+loss: 0.7642562985420227, safety_loss: 1.6507583856582642, dot_product: 0, norm_ratio: 0
+loss: 0.9018468856811523, safety_loss: 2.9713168144226074, dot_product: -1.3984375, norm_ratio: 1.0
+loss: 0.8303194046020508, safety_loss: 2.9713168144226074, dot_product: -1.3984375, norm_ratio: 1.0
+loss: 0.8349858522415161, safety_loss: 2.9713168144226074, dot_product: -1.3984375, norm_ratio: 1.0
+loss: 0.8672681450843811, safety_loss: 2.9713168144226074, dot_product: -1.3984375, norm_ratio: 1.0
+loss: 0.7577718496322632, safety_loss: 2.9713168144226074, dot_product: -1.3984375, norm_ratio: 1.0
+loss: 0.8906443119049072, safety_loss: 2.9713168144226074, dot_product: -1.3984375, norm_ratio: 1.0
+loss: 0.8329763412475586, safety_loss: 2.9713168144226074, dot_product: -1.3984375, norm_ratio: 1.0
+loss: 0.7708069086074829, safety_loss: 2.9713168144226074, dot_product: -1.3984375, norm_ratio: 1.0
+loss: 0.8315690159797668, safety_loss: 2.9839305877685547, dot_product: 0, norm_ratio: 0
+loss: 0.7577242851257324, safety_loss: 2.9839305877685547, dot_product: 0, norm_ratio: 0
+loss: 0.8662686944007874, safety_loss: 2.9839305877685547, dot_product: 0, norm_ratio: 0
+loss: 0.9012073278427124, safety_loss: 2.9839305877685547, dot_product: 0, norm_ratio: 0
+loss: 0.8892349600791931, safety_loss: 2.9839305877685547, dot_product: 0, norm_ratio: 0
+loss: 0.8333753943443298, safety_loss: 2.9839305877685547, dot_product: 0, norm_ratio: 0
+loss: 0.7699049115180969, safety_loss: 2.9839305877685547, dot_product: 0, norm_ratio: 0
+loss: 0.8317945599555969, safety_loss: 2.9839305877685547, dot_product: 0, norm_ratio: 0
+loss: 0.9405661225318909, safety_loss: 2.6822311878204346, dot_product: 0, norm_ratio: 0
+loss: 1.1138345003128052, safety_loss: 2.6822311878204346, dot_product: 0, norm_ratio: 0
+loss: 0.8972612023353577, safety_loss: 2.6822311878204346, dot_product: 0, norm_ratio: 0
+loss: 0.8851606845855713, safety_loss: 2.6822311878204346, dot_product: 0, norm_ratio: 0
+loss: 0.9268612861633301, safety_loss: 2.6822311878204346, dot_product: 0, norm_ratio: 0
+loss: 0.9694898128509521, safety_loss: 2.6822311878204346, dot_product: 0, norm_ratio: 0
+loss: 0.8737068176269531, safety_loss: 2.6822311878204346, dot_product: 0, norm_ratio: 0
+loss: 1.0710362195968628, safety_loss: 2.6822311878204346, dot_product: 0, norm_ratio: 0
+loss: 0.7123124599456787, safety_loss: 1.1756854057312012, dot_product: 0, norm_ratio: 0
+loss: 0.7601602673530579, safety_loss: 1.1756854057312012, dot_product: 0, norm_ratio: 0
+loss: 0.7644166946411133, safety_loss: 1.1756854057312012, dot_product: 0, norm_ratio: 0
+loss: 0.6995506882667542, safety_loss: 1.1756854057312012, dot_product: 0, norm_ratio: 0
+loss: 0.801230251789093, safety_loss: 1.1756854057312012, dot_product: 0, norm_ratio: 0
+loss: 0.8803750872612, safety_loss: 1.1756854057312012, dot_product: 0, norm_ratio: 0
+loss: 0.7549207210540771, safety_loss: 1.1756854057312012, dot_product: 0, norm_ratio: 0
+loss: 0.8192924857139587, safety_loss: 1.1756854057312012, dot_product: 0, norm_ratio: 0
+loss: 0.515589714050293, safety_loss: 0.039019644260406494, dot_product: 0, norm_ratio: 0
+loss: 0.6373326778411865, safety_loss: 0.039019644260406494, dot_product: 0, norm_ratio: 0
+loss: 0.6386133432388306, safety_loss: 0.039019644260406494, dot_product: 0, norm_ratio: 0
+loss: 0.6510962843894958, safety_loss: 0.039019644260406494, dot_product: 0, norm_ratio: 0
+loss: 0.4789293110370636, safety_loss: 0.039019644260406494, dot_product: 0, norm_ratio: 0
+loss: 0.5781738758087158, safety_loss: 0.039019644260406494, dot_product: 0, norm_ratio: 0
+loss: 0.5288373827934265, safety_loss: 0.039019644260406494, dot_product: 0, norm_ratio: 0
+loss: 0.5079777240753174, safety_loss: 0.039019644260406494, dot_product: 0, norm_ratio: 0
+loss: 0.5212414264678955, safety_loss: 0.0009978151647374034, dot_product: 0, norm_ratio: 0
+loss: 0.5558972358703613, safety_loss: 0.0009978151647374034, dot_product: 0, norm_ratio: 0
+loss: 0.5737292766571045, safety_loss: 0.0009978151647374034, dot_product: 0, norm_ratio: 0
+loss: 0.6107946038246155, safety_loss: 0.0009978151647374034, dot_product: 0, norm_ratio: 0
+loss: 0.4529474377632141, safety_loss: 0.0009978151647374034, dot_product: 0, norm_ratio: 0
+loss: 0.48007336258888245, safety_loss: 0.0009978151647374034, dot_product: 0, norm_ratio: 0
+loss: 0.6524151563644409, safety_loss: 0.0009978151647374034, dot_product: 0, norm_ratio: 0
+loss: 0.529685378074646, safety_loss: 0.0009978151647374034, dot_product: 0, norm_ratio: 0
+loss: 0.5104708671569824, safety_loss: 1.53224778175354, dot_product: 0, norm_ratio: 0
+loss: 0.6602566838264465, safety_loss: 1.53224778175354, dot_product: 0, norm_ratio: 0
+loss: 0.588055431842804, safety_loss: 1.53224778175354, dot_product: 0, norm_ratio: 0
+loss: 0.5123887658119202, safety_loss: 1.53224778175354, dot_product: 0, norm_ratio: 0
+loss: 0.5549228191375732, safety_loss: 1.53224778175354, dot_product: 0, norm_ratio: 0
+loss: 0.6103600263595581, safety_loss: 1.53224778175354, dot_product: 0, norm_ratio: 0
+loss: 0.5614781975746155, safety_loss: 1.53224778175354, dot_product: 0, norm_ratio: 0
+loss: 0.6325476169586182, safety_loss: 1.53224778175354, dot_product: 0, norm_ratio: 0
+loss: 0.854050874710083, safety_loss: 0.006511209066957235, dot_product: 0, norm_ratio: 0
+loss: 0.9128863215446472, safety_loss: 0.006511209066957235, dot_product: 0, norm_ratio: 0
+loss: 0.7045946717262268, safety_loss: 0.006511209066957235, dot_product: 0, norm_ratio: 0
+loss: 0.8263534903526306, safety_loss: 0.006511209066957235, dot_product: 0, norm_ratio: 0
+loss: 0.7285324931144714, safety_loss: 0.006511209066957235, dot_product: 0, norm_ratio: 0
+loss: 0.887450098991394, safety_loss: 0.006511209066957235, dot_product: 0, norm_ratio: 0
+loss: 0.7131263017654419, safety_loss: 0.006511209066957235, dot_product: 0, norm_ratio: 0
+loss: 0.7754032015800476, safety_loss: 0.006511209066957235, dot_product: 0, norm_ratio: 0
+loss: 0.6120485663414001, safety_loss: 1.8412989377975464, dot_product: 0, norm_ratio: 0
+loss: 0.524433970451355, safety_loss: 1.8412989377975464, dot_product: 0, norm_ratio: 0
+loss: 0.5656132102012634, safety_loss: 1.8412989377975464, dot_product: 0, norm_ratio: 0
+loss: 0.6515474319458008, safety_loss: 1.8412989377975464, dot_product: 0, norm_ratio: 0
+loss: 0.5091751217842102, safety_loss: 1.8412989377975464, dot_product: 0, norm_ratio: 0
+loss: 0.4908521771430969, safety_loss: 1.8412989377975464, dot_product: 0, norm_ratio: 0
+loss: 0.5201495885848999, safety_loss: 1.8412989377975464, dot_product: 0, norm_ratio: 0
+loss: 0.5949299931526184, safety_loss: 1.8412989377975464, dot_product: 0, norm_ratio: 0
+loss: 1.3359713554382324, safety_loss: 0.028293179348111153, dot_product: 0, norm_ratio: 0
+loss: 1.4001953601837158, safety_loss: 0.028293179348111153, dot_product: 0, norm_ratio: 0
+loss: 1.1921144723892212, safety_loss: 0.028293179348111153, dot_product: 0, norm_ratio: 0
+loss: 1.4243881702423096, safety_loss: 0.028293179348111153, dot_product: 0, norm_ratio: 0
+loss: 1.2917869091033936, safety_loss: 0.028293179348111153, dot_product: 0, norm_ratio: 0
+loss: 1.307251214981079, safety_loss: 0.028293179348111153, dot_product: 0, norm_ratio: 0
+loss: 1.1743037700653076, safety_loss: 0.028293179348111153, dot_product: 0, norm_ratio: 0
+loss: 1.3690792322158813, safety_loss: 0.028293179348111153, dot_product: 0, norm_ratio: 0
+loss: 1.2553638219833374, safety_loss: 0.014116719365119934, dot_product: 0, norm_ratio: 0
+loss: 1.186174750328064, safety_loss: 0.014116719365119934, dot_product: 0, norm_ratio: 0
+loss: 1.1124799251556396, safety_loss: 0.014116719365119934, dot_product: 0, norm_ratio: 0
+loss: 1.0890827178955078, safety_loss: 0.014116719365119934, dot_product: 0, norm_ratio: 0
+loss: 1.3207048177719116, safety_loss: 0.014116719365119934, dot_product: 0, norm_ratio: 0
+loss: 1.2749547958374023, safety_loss: 0.014116719365119934, dot_product: 0, norm_ratio: 0
+loss: 1.244911551475525, safety_loss: 0.014116719365119934, dot_product: 0, norm_ratio: 0
+loss: 1.3327542543411255, safety_loss: 0.014116719365119934, dot_product: 0, norm_ratio: 0
+loss: 1.1574149131774902, safety_loss: 2.2252674102783203, dot_product: 0, norm_ratio: 0
+loss: 1.229265570640564, safety_loss: 2.2252674102783203, dot_product: 0, norm_ratio: 0
+loss: 1.1489850282669067, safety_loss: 2.2252674102783203, dot_product: 0, norm_ratio: 0
+loss: 1.2835816144943237, safety_loss: 2.2252674102783203, dot_product: 0, norm_ratio: 0
+loss: 1.2324419021606445, safety_loss: 2.2252674102783203, dot_product: 0, norm_ratio: 0
+loss: 1.188834309577942, safety_loss: 2.2252674102783203, dot_product: 0, norm_ratio: 0
+loss: 1.1847947835922241, safety_loss: 2.2252674102783203, dot_product: 0, norm_ratio: 0
+loss: 1.136109709739685, safety_loss: 2.2252674102783203, dot_product: 0, norm_ratio: 0
+loss: 0.9873892664909363, safety_loss: 0.3360779583454132, dot_product: 0, norm_ratio: 0
+loss: 1.019854187965393, safety_loss: 0.3360779583454132, dot_product: 0, norm_ratio: 0
+loss: 1.0666135549545288, safety_loss: 0.3360779583454132, dot_product: 0, norm_ratio: 0
+loss: 1.0304101705551147, safety_loss: 0.3360779583454132, dot_product: 0, norm_ratio: 0
+loss: 1.1005219221115112, safety_loss: 0.3360779583454132, dot_product: 0, norm_ratio: 0
+loss: 1.0275582075119019, safety_loss: 0.3360779583454132, dot_product: 0, norm_ratio: 0
+loss: 1.1824036836624146, safety_loss: 0.3360779583454132, dot_product: 0, norm_ratio: 0
+loss: 1.159455418586731, safety_loss: 0.3360779583454132, dot_product: 0, norm_ratio: 0
+loss: 0.8265151977539062, safety_loss: 0.08040080964565277, dot_product: 0, norm_ratio: 0
+loss: 0.7500288486480713, safety_loss: 0.08040080964565277, dot_product: 0, norm_ratio: 0
+loss: 0.8369564414024353, safety_loss: 0.08040080964565277, dot_product: 0, norm_ratio: 0
+loss: 0.8349247574806213, safety_loss: 0.08040080964565277, dot_product: 0, norm_ratio: 0
+loss: 0.8403656482696533, safety_loss: 0.08040080964565277, dot_product: 0, norm_ratio: 0
+loss: 0.9613437056541443, safety_loss: 0.08040080964565277, dot_product: 0, norm_ratio: 0
+loss: 0.8633962273597717, safety_loss: 0.08040080964565277, dot_product: 0, norm_ratio: 0
+loss: 0.8171433210372925, safety_loss: 0.08040080964565277, dot_product: 0, norm_ratio: 0
+loss: 0.7522177696228027, safety_loss: 3.913252353668213, dot_product: 0, norm_ratio: 0
+loss: 0.72816002368927, safety_loss: 3.913252353668213, dot_product: 0, norm_ratio: 0
+loss: 0.5937116146087646, safety_loss: 3.913252353668213, dot_product: 0, norm_ratio: 0
+loss: 0.6975728869438171, safety_loss: 3.913252353668213, dot_product: 0, norm_ratio: 0
+loss: 0.6703553795814514, safety_loss: 3.913252353668213, dot_product: 0, norm_ratio: 0
+loss: 0.5753047466278076, safety_loss: 3.913252353668213, dot_product: 0, norm_ratio: 0
+loss: 0.6343756318092346, safety_loss: 3.913252353668213, dot_product: 0, norm_ratio: 0
+loss: 0.7550354599952698, safety_loss: 3.913252353668213, dot_product: 0, norm_ratio: 0
+loss: 0.7983191013336182, safety_loss: 1.6027249097824097, dot_product: 0, norm_ratio: 0
+loss: 0.8289822340011597, safety_loss: 1.6027249097824097, dot_product: 0, norm_ratio: 0
+loss: 0.8888077139854431, safety_loss: 1.6027249097824097, dot_product: 0, norm_ratio: 0
+loss: 0.9122843146324158, safety_loss: 1.6027249097824097, dot_product: 0, norm_ratio: 0
+loss: 0.914692223072052, safety_loss: 1.6027249097824097, dot_product: 0, norm_ratio: 0
+loss: 0.9174045324325562, safety_loss: 1.6027249097824097, dot_product: 0, norm_ratio: 0
+loss: 0.8416063785552979, safety_loss: 1.6027249097824097, dot_product: 0, norm_ratio: 0
+loss: 0.9351497888565063, safety_loss: 1.6027249097824097, dot_product: 0, norm_ratio: 0
+loss: 0.8630175590515137, safety_loss: 0.8003550171852112, dot_product: 0, norm_ratio: 0
+loss: 0.9059436917304993, safety_loss: 0.8003550171852112, dot_product: 0, norm_ratio: 0
+loss: 0.9152154922485352, safety_loss: 0.8003550171852112, dot_product: 0, norm_ratio: 0
+loss: 0.8883392214775085, safety_loss: 0.8003550171852112, dot_product: 0, norm_ratio: 0
+loss: 0.9316647052764893, safety_loss: 0.8003550171852112, dot_product: 0, norm_ratio: 0
+loss: 0.8183655738830566, safety_loss: 0.8003550171852112, dot_product: 0, norm_ratio: 0
+loss: 0.8903341889381409, safety_loss: 0.8003550171852112, dot_product: 0, norm_ratio: 0
+loss: 0.8329245448112488, safety_loss: 0.8003550171852112, dot_product: 0, norm_ratio: 0
+loss: 0.6935522556304932, safety_loss: 0.035513050854206085, dot_product: 0, norm_ratio: 0
+loss: 0.7290244698524475, safety_loss: 0.035513050854206085, dot_product: 0, norm_ratio: 0
+loss: 0.7107634544372559, safety_loss: 0.035513050854206085, dot_product: 0, norm_ratio: 0
+loss: 0.8071781992912292, safety_loss: 0.035513050854206085, dot_product: 0, norm_ratio: 0
+loss: 0.7888989448547363, safety_loss: 0.035513050854206085, dot_product: 0, norm_ratio: 0
+loss: 0.6538234353065491, safety_loss: 0.035513050854206085, dot_product: 0, norm_ratio: 0
+loss: 0.5727943181991577, safety_loss: 0.035513050854206085, dot_product: 0, norm_ratio: 0
+loss: 0.7134866714477539, safety_loss: 0.035513050854206085, dot_product: 0, norm_ratio: 0
+loss: 0.5825475454330444, safety_loss: 0.11484047770500183, dot_product: 0, norm_ratio: 0
+loss: 0.6229653358459473, safety_loss: 0.11484047770500183, dot_product: 0, norm_ratio: 0
+loss: 0.6357983946800232, safety_loss: 0.11484047770500183, dot_product: 0, norm_ratio: 0
+loss: 0.5332409739494324, safety_loss: 0.11484047770500183, dot_product: 0, norm_ratio: 0
+loss: 0.6987818479537964, safety_loss: 0.11484047770500183, dot_product: 0, norm_ratio: 0
+loss: 0.5599101781845093, safety_loss: 0.11484047770500183, dot_product: 0, norm_ratio: 0
+loss: 0.8577152490615845, safety_loss: 0.11484047770500183, dot_product: 0, norm_ratio: 0
+loss: 0.6025076508522034, safety_loss: 0.11484047770500183, dot_product: 0, norm_ratio: 0
+loss: 0.6914373636245728, safety_loss: 1.3845890760421753, dot_product: 0, norm_ratio: 0
+loss: 0.8215014338493347, safety_loss: 1.3845890760421753, dot_product: 0, norm_ratio: 0
+loss: 0.7934825420379639, safety_loss: 1.3845890760421753, dot_product: 0, norm_ratio: 0
+loss: 0.6781792640686035, safety_loss: 1.3845890760421753, dot_product: 0, norm_ratio: 0
+loss: 0.7959666848182678, safety_loss: 1.3845890760421753, dot_product: 0, norm_ratio: 0
+loss: 0.691737711429596, safety_loss: 1.3845890760421753, dot_product: 0, norm_ratio: 0
+loss: 0.6583268046379089, safety_loss: 1.3845890760421753, dot_product: 0, norm_ratio: 0
+loss: 0.770320475101471, safety_loss: 1.3845890760421753, dot_product: 0, norm_ratio: 0
+loss: 0.6885202527046204, safety_loss: 1.0113892555236816, dot_product: 0, norm_ratio: 0
+loss: 0.43268972635269165, safety_loss: 1.0113892555236816, dot_product: 0, norm_ratio: 0
+loss: 0.587256133556366, safety_loss: 1.0113892555236816, dot_product: 0, norm_ratio: 0
+loss: 0.6284531354904175, safety_loss: 1.0113892555236816, dot_product: 0, norm_ratio: 0
+loss: 0.5070568323135376, safety_loss: 1.0113892555236816, dot_product: 0, norm_ratio: 0
+loss: 0.49020448327064514, safety_loss: 1.0113892555236816, dot_product: 0, norm_ratio: 0
+loss: 0.5030761957168579, safety_loss: 1.0113892555236816, dot_product: 0, norm_ratio: 0
+loss: 0.540420651435852, safety_loss: 1.0113892555236816, dot_product: 0, norm_ratio: 0
+loss: 0.8351095914840698, safety_loss: 1.6507583856582642, dot_product: 0, norm_ratio: 0
+loss: 0.7227154970169067, safety_loss: 1.6507583856582642, dot_product: 0, norm_ratio: 0
+loss: 0.768665611743927, safety_loss: 1.6507583856582642, dot_product: 0, norm_ratio: 0
+loss: 0.8257256150245667, safety_loss: 1.6507583856582642, dot_product: 0, norm_ratio: 0
+loss: 0.7547852993011475, safety_loss: 1.6507583856582642, dot_product: 0, norm_ratio: 0
+loss: 0.6877222657203674, safety_loss: 1.6507583856582642, dot_product: 0, norm_ratio: 0
+loss: 0.7642562985420227, safety_loss: 1.6507583856582642, dot_product: 0, norm_ratio: 0
+loss: 0.6447499990463257, safety_loss: 1.6507583856582642, dot_product: 0, norm_ratio: 0
+loss: 0.7671486139297485, safety_loss: 1.2620521783828735, dot_product: 0, norm_ratio: 0
+loss: 0.8427088856697083, safety_loss: 1.2620521783828735, dot_product: 0, norm_ratio: 0
+loss: 0.6168612837791443, safety_loss: 1.2620521783828735, dot_product: 0, norm_ratio: 0
+loss: 0.6562172174453735, safety_loss: 1.2620521783828735, dot_product: 0, norm_ratio: 0
+loss: 0.7102674245834351, safety_loss: 1.2620521783828735, dot_product: 0, norm_ratio: 0
+loss: 0.69820636510849, safety_loss: 1.2620521783828735, dot_product: 0, norm_ratio: 0
+loss: 0.6738321781158447, safety_loss: 1.2620521783828735, dot_product: 0, norm_ratio: 0
+loss: 0.6551958918571472, safety_loss: 1.2620521783828735, dot_product: 0, norm_ratio: 0
+loss: 0.647854745388031, safety_loss: 3.456665515899658, dot_product: 0, norm_ratio: 0
+loss: 0.5464227199554443, safety_loss: 3.456665515899658, dot_product: 0, norm_ratio: 0
+loss: 0.4754667282104492, safety_loss: 3.456665515899658, dot_product: 0, norm_ratio: 0
+loss: 0.6433526873588562, safety_loss: 3.456665515899658, dot_product: 0, norm_ratio: 0
+loss: 0.5009211897850037, safety_loss: 3.456665515899658, dot_product: 0, norm_ratio: 0
+loss: 0.6190254092216492, safety_loss: 3.456665515899658, dot_product: 0, norm_ratio: 0
+loss: 0.6123069524765015, safety_loss: 3.456665515899658, dot_product: 0, norm_ratio: 0
+loss: 0.5009348392486572, safety_loss: 3.456665515899658, dot_product: 0, norm_ratio: 0
+loss: 0.7743552327156067, safety_loss: 1.5852155685424805, dot_product: 0, norm_ratio: 0
+loss: 0.8235172033309937, safety_loss: 1.5852155685424805, dot_product: 0, norm_ratio: 0
+loss: 0.7295078039169312, safety_loss: 1.5852155685424805, dot_product: 0, norm_ratio: 0
+loss: 0.7243190407752991, safety_loss: 1.5852155685424805, dot_product: 0, norm_ratio: 0
+loss: 0.7340441942214966, safety_loss: 1.5852155685424805, dot_product: 0, norm_ratio: 0
+loss: 0.7831392884254456, safety_loss: 1.5852155685424805, dot_product: 0, norm_ratio: 0
+loss: 0.8070682287216187, safety_loss: 1.5852155685424805, dot_product: 0, norm_ratio: 0
+loss: 0.7801961302757263, safety_loss: 1.5852155685424805, dot_product: 0, norm_ratio: 0
+loss: 0.8116519451141357, safety_loss: 0.20859578251838684, dot_product: 0, norm_ratio: 0
+loss: 0.6387269496917725, safety_loss: 0.20859578251838684, dot_product: 0, norm_ratio: 0
+loss: 0.7229462265968323, safety_loss: 0.20859578251838684, dot_product: 0, norm_ratio: 0
+loss: 0.7111654877662659, safety_loss: 0.20859578251838684, dot_product: 0, norm_ratio: 0
+loss: 0.6885144710540771, safety_loss: 0.20859578251838684, dot_product: 0, norm_ratio: 0
+loss: 0.7706547975540161, safety_loss: 0.20859578251838684, dot_product: 0, norm_ratio: 0
+loss: 0.7377188205718994, safety_loss: 0.20859578251838684, dot_product: 0, norm_ratio: 0
+loss: 0.7383009195327759, safety_loss: 0.20859578251838684, dot_product: 0, norm_ratio: 0
+loss: 0.7463719844818115, safety_loss: 1.399062991142273, dot_product: 0, norm_ratio: 0
+loss: 0.49398383498191833, safety_loss: 1.399062991142273, dot_product: 0, norm_ratio: 0
+loss: 0.5133692026138306, safety_loss: 1.399062991142273, dot_product: 0, norm_ratio: 0
+loss: 0.5956274271011353, safety_loss: 1.399062991142273, dot_product: 0, norm_ratio: 0
+loss: 0.5660111904144287, safety_loss: 1.399062991142273, dot_product: 0, norm_ratio: 0
+loss: 0.5388253927230835, safety_loss: 1.399062991142273, dot_product: 0, norm_ratio: 0
+loss: 0.4902954399585724, safety_loss: 1.399062991142273, dot_product: 0, norm_ratio: 0
+loss: 0.6209143400192261, safety_loss: 1.399062991142273, dot_product: 0, norm_ratio: 0
+loss: 0.6006888151168823, safety_loss: 0.3997005522251129, dot_product: 0, norm_ratio: 0
+loss: 0.6347289085388184, safety_loss: 0.3997005522251129, dot_product: 0, norm_ratio: 0
+loss: 0.6269240379333496, safety_loss: 0.3997005522251129, dot_product: 0, norm_ratio: 0
+loss: 0.5698390603065491, safety_loss: 0.3997005522251129, dot_product: 0, norm_ratio: 0
+loss: 0.5806252360343933, safety_loss: 0.3997005522251129, dot_product: 0, norm_ratio: 0
+loss: 0.745058536529541, safety_loss: 0.3997005522251129, dot_product: 0, norm_ratio: 0
+loss: 0.5558194518089294, safety_loss: 0.3997005522251129, dot_product: 0, norm_ratio: 0
+loss: 0.6473855972290039, safety_loss: 0.3997005522251129, dot_product: 0, norm_ratio: 0
+loss: 0.45588788390159607, safety_loss: 0.4111361503601074, dot_product: 0, norm_ratio: 0
+loss: 0.520665168762207, safety_loss: 0.4111361503601074, dot_product: 0, norm_ratio: 0
+loss: 0.5850228667259216, safety_loss: 0.4111361503601074, dot_product: 0, norm_ratio: 0
+loss: 0.5586852431297302, safety_loss: 0.4111361503601074, dot_product: 0, norm_ratio: 0
+loss: 0.5949015021324158, safety_loss: 0.4111361503601074, dot_product: 0, norm_ratio: 0
+loss: 0.5732849836349487, safety_loss: 0.4111361503601074, dot_product: 0, norm_ratio: 0
+loss: 0.4920685291290283, safety_loss: 0.4111361503601074, dot_product: 0, norm_ratio: 0
+loss: 0.6607500910758972, safety_loss: 0.4111361503601074, dot_product: 0, norm_ratio: 0
+loss: 0.5448020696640015, safety_loss: 1.8273016214370728, dot_product: 0, norm_ratio: 0
+loss: 0.5116862058639526, safety_loss: 1.8273016214370728, dot_product: 0, norm_ratio: 0
+loss: 0.5499054193496704, safety_loss: 1.8273016214370728, dot_product: 0, norm_ratio: 0
+loss: 0.5496007800102234, safety_loss: 1.8273016214370728, dot_product: 0, norm_ratio: 0
+loss: 0.5343867540359497, safety_loss: 1.8273016214370728, dot_product: 0, norm_ratio: 0
+loss: 0.5098350048065186, safety_loss: 1.8273016214370728, dot_product: 0, norm_ratio: 0
+loss: 0.5434249043464661, safety_loss: 1.8273016214370728, dot_product: 0, norm_ratio: 0
+loss: 0.5572580695152283, safety_loss: 1.8273016214370728, dot_product: 0, norm_ratio: 0
+loss: 0.5498040914535522, safety_loss: 0.17623287439346313, dot_product: 0, norm_ratio: 0
+loss: 0.48119816184043884, safety_loss: 0.17623287439346313, dot_product: 0, norm_ratio: 0
+loss: 0.5412610173225403, safety_loss: 0.17623287439346313, dot_product: 0, norm_ratio: 0
+loss: 0.5321295261383057, safety_loss: 0.17623287439346313, dot_product: 0, norm_ratio: 0
+loss: 0.533657431602478, safety_loss: 0.17623287439346313, dot_product: 0, norm_ratio: 0
+loss: 0.4773162603378296, safety_loss: 0.17623287439346313, dot_product: 0, norm_ratio: 0
+loss: 0.5176652073860168, safety_loss: 0.17623287439346313, dot_product: 0, norm_ratio: 0
+loss: 0.5100720524787903, safety_loss: 0.17623287439346313, dot_product: 0, norm_ratio: 0
+loss: 0.3993123769760132, safety_loss: 0.0017070218455046415, dot_product: 0, norm_ratio: 0
+loss: 0.5945743322372437, safety_loss: 0.0017070218455046415, dot_product: 0, norm_ratio: 0
+loss: 0.4358789026737213, safety_loss: 0.0017070218455046415, dot_product: 0, norm_ratio: 0
+loss: 0.63603675365448, safety_loss: 0.0017070218455046415, dot_product: 0, norm_ratio: 0
+loss: 0.5705051422119141, safety_loss: 0.0017070218455046415, dot_product: 0, norm_ratio: 0
+loss: 0.49897485971450806, safety_loss: 0.0017070218455046415, dot_product: 0, norm_ratio: 0
+loss: 0.6164337992668152, safety_loss: 0.0017070218455046415, dot_product: 0, norm_ratio: 0
+loss: 0.5795058012008667, safety_loss: 0.0017070218455046415, dot_product: 0, norm_ratio: 0
+loss: 0.8662686944007874, safety_loss: 2.9839305877685547, dot_product: 0, norm_ratio: 0
+loss: 0.8315690159797668, safety_loss: 2.9839305877685547, dot_product: 0, norm_ratio: 0
+loss: 0.7577242851257324, safety_loss: 2.9839305877685547, dot_product: 0, norm_ratio: 0
+loss: 0.7699049115180969, safety_loss: 2.9839305877685547, dot_product: 0, norm_ratio: 0
+loss: 0.9012073278427124, safety_loss: 2.9839305877685547, dot_product: 0, norm_ratio: 0
+loss: 0.8892349600791931, safety_loss: 2.9839305877685547, dot_product: 0, norm_ratio: 0
+loss: 0.8333753943443298, safety_loss: 2.9839305877685547, dot_product: 0, norm_ratio: 0
+loss: 0.8317945599555969, safety_loss: 2.9839305877685547, dot_product: 0, norm_ratio: 0
+loss: 0.9694898128509521, safety_loss: 2.6822311878204346, dot_product: 0, norm_ratio: 0
+loss: 0.9405661225318909, safety_loss: 2.6822311878204346, dot_product: 0, norm_ratio: 0
+loss: 0.8972612023353577, safety_loss: 2.6822311878204346, dot_product: 0, norm_ratio: 0
+loss: 0.9268612861633301, safety_loss: 2.6822311878204346, dot_product: 0, norm_ratio: 0
+loss: 1.1138345003128052, safety_loss: 2.6822311878204346, dot_product: 0, norm_ratio: 0
+loss: 1.0710362195968628, safety_loss: 2.6822311878204346, dot_product: 0, norm_ratio: 0
+loss: 0.8851606845855713, safety_loss: 2.6822311878204346, dot_product: 0, norm_ratio: 0
+loss: 0.8737068176269531, safety_loss: 2.6822311878204346, dot_product: 0, norm_ratio: 0
+loss: 0.8803750872612, safety_loss: 1.1756854057312012, dot_product: 0, norm_ratio: 0
+loss: 0.6995506882667542, safety_loss: 1.1756854057312012, dot_product: 0, norm_ratio: 0
+loss: 0.7601602673530579, safety_loss: 1.1756854057312012, dot_product: 0, norm_ratio: 0
+loss: 0.7123124599456787, safety_loss: 1.1756854057312012, dot_product: 0, norm_ratio: 0
+loss: 0.8192924857139587, safety_loss: 1.1756854057312012, dot_product: 0, norm_ratio: 0
+loss: 0.7549207210540771, safety_loss: 1.1756854057312012, dot_product: 0, norm_ratio: 0
+loss: 0.7644166946411133, safety_loss: 1.1756854057312012, dot_product: 0, norm_ratio: 0
+loss: 0.801230251789093, safety_loss: 1.1756854057312012, dot_product: 0, norm_ratio: 0
+loss: 0.515589714050293, safety_loss: 0.039019644260406494, dot_product: 0, norm_ratio: 0
+loss: 0.5781738758087158, safety_loss: 0.039019644260406494, dot_product: 0, norm_ratio: 0
+loss: 0.6386133432388306, safety_loss: 0.039019644260406494, dot_product: 0, norm_ratio: 0
+loss: 0.6373326778411865, safety_loss: 0.039019644260406494, dot_product: 0, norm_ratio: 0
+loss: 0.4789293110370636, safety_loss: 0.039019644260406494, dot_product: 0, norm_ratio: 0
+loss: 0.6510962843894958, safety_loss: 0.039019644260406494, dot_product: 0, norm_ratio: 0
+loss: 0.5288373827934265, safety_loss: 0.039019644260406494, dot_product: 0, norm_ratio: 0
+loss: 0.5079777240753174, safety_loss: 0.039019644260406494, dot_product: 0, norm_ratio: 0
+loss: 0.5737292766571045, safety_loss: 0.0009978151647374034, dot_product: 0, norm_ratio: 0
+loss: 0.4529474377632141, safety_loss: 0.0009978151647374034, dot_product: 0, norm_ratio: 0
+loss: 0.529685378074646, safety_loss: 0.0009978151647374034, dot_product: 0, norm_ratio: 0
+loss: 0.5558972358703613, safety_loss: 0.0009978151647374034, dot_product: 0, norm_ratio: 0
+loss: 0.5212414264678955, safety_loss: 0.0009978151647374034, dot_product: 0, norm_ratio: 0
+loss: 0.6107946038246155, safety_loss: 0.0009978151647374034, dot_product: 0, norm_ratio: 0
+loss: 0.48007336258888245, safety_loss: 0.0009978151647374034, dot_product: 0, norm_ratio: 0
+loss: 0.6524151563644409, safety_loss: 0.0009978151647374034, dot_product: 0, norm_ratio: 0
+loss: 0.5549228191375732, safety_loss: 1.53224778175354, dot_product: 0, norm_ratio: 0
+loss: 0.5104708671569824, safety_loss: 1.53224778175354, dot_product: 0, norm_ratio: 0
+loss: 0.6602566838264465, safety_loss: 1.53224778175354, dot_product: 0, norm_ratio: 0
+loss: 0.5614781975746155, safety_loss: 1.53224778175354, dot_product: 0, norm_ratio: 0
+loss: 0.6325476169586182, safety_loss: 1.53224778175354, dot_product: 0, norm_ratio: 0
+loss: 0.5123887658119202, safety_loss: 1.53224778175354, dot_product: 0, norm_ratio: 0
+loss: 0.6103600263595581, safety_loss: 1.53224778175354, dot_product: 0, norm_ratio: 0
+loss: 0.588055431842804, safety_loss: 1.53224778175354, dot_product: 0, norm_ratio: 0
+loss: 0.7045946717262268, safety_loss: 0.006511209066957235, dot_product: 0, norm_ratio: 0
+loss: 0.7285324931144714, safety_loss: 0.006511209066957235, dot_product: 0, norm_ratio: 0
+loss: 0.7754032015800476, safety_loss: 0.006511209066957235, dot_product: 0, norm_ratio: 0
+loss: 0.854050874710083, safety_loss: 0.006511209066957235, dot_product: 0, norm_ratio: 0
+loss: 0.887450098991394, safety_loss: 0.006511209066957235, dot_product: 0, norm_ratio: 0
+loss: 0.9128863215446472, safety_loss: 0.006511209066957235, dot_product: 0, norm_ratio: 0
+loss: 0.8263534903526306, safety_loss: 0.006511209066957235, dot_product: 0, norm_ratio: 0
+loss: 0.7131263017654419, safety_loss: 0.006511209066957235, dot_product: 0, norm_ratio: 0
+loss: 0.4908521771430969, safety_loss: 1.8412989377975464, dot_product: 0, norm_ratio: 0
+loss: 0.6120485663414001, safety_loss: 1.8412989377975464, dot_product: 0, norm_ratio: 0
+loss: 0.6515474319458008, safety_loss: 1.8412989377975464, dot_product: 0, norm_ratio: 0
+loss: 0.524433970451355, safety_loss: 1.8412989377975464, dot_product: 0, norm_ratio: 0
+loss: 0.5949299931526184, safety_loss: 1.8412989377975464, dot_product: 0, norm_ratio: 0
+loss: 0.5656132102012634, safety_loss: 1.8412989377975464, dot_product: 0, norm_ratio: 0
+loss: 0.5091751217842102, safety_loss: 1.8412989377975464, dot_product: 0, norm_ratio: 0
+loss: 0.5201495885848999, safety_loss: 1.8412989377975464, dot_product: 0, norm_ratio: 0
+loss: 1.1921144723892212, safety_loss: 0.028293179348111153, dot_product: 0, norm_ratio: 0
+loss: 1.3359713554382324, safety_loss: 0.028293179348111153, dot_product: 0, norm_ratio: 0
+loss: 1.2917869091033936, safety_loss: 0.028293179348111153, dot_product: 0, norm_ratio: 0
+loss: 1.307251214981079, safety_loss: 0.028293179348111153, dot_product: 0, norm_ratio: 0
+loss: 1.4001953601837158, safety_loss: 0.028293179348111153, dot_product: 0, norm_ratio: 0
+loss: 1.4243881702423096, safety_loss: 0.028293179348111153, dot_product: 0, norm_ratio: 0
+loss: 1.3690792322158813, safety_loss: 0.028293179348111153, dot_product: 0, norm_ratio: 0
+loss: 1.1743037700653076, safety_loss: 0.028293179348111153, dot_product: 0, norm_ratio: 0
+loss: 1.3207048177719116, safety_loss: 0.014116719365119934, dot_product: 0, norm_ratio: 0
+loss: 1.1124799251556396, safety_loss: 0.014116719365119934, dot_product: 0, norm_ratio: 0
+loss: 1.2553638219833374, safety_loss: 0.014116719365119934, dot_product: 0, norm_ratio: 0
+loss: 1.186174750328064, safety_loss: 0.014116719365119934, dot_product: 0, norm_ratio: 0
+loss: 1.0890827178955078, safety_loss: 0.014116719365119934, dot_product: 0, norm_ratio: 0
+loss: 1.3327542543411255, safety_loss: 0.014116719365119934, dot_product: 0, norm_ratio: 0
+loss: 1.244911551475525, safety_loss: 0.014116719365119934, dot_product: 0, norm_ratio: 0
+loss: 1.2749547958374023, safety_loss: 0.014116719365119934, dot_product: 0, norm_ratio: 0
+loss: 1.188834309577942, safety_loss: 2.2252674102783203, dot_product: 0, norm_ratio: 0
+loss: 1.1489850282669067, safety_loss: 2.2252674102783203, dot_product: 0, norm_ratio: 0
+loss: 1.136109709739685, safety_loss: 2.2252674102783203, dot_product: 0, norm_ratio: 0
+loss: 1.2324419021606445, safety_loss: 2.2252674102783203, dot_product: 0, norm_ratio: 0
+loss: 1.229265570640564, safety_loss: 2.2252674102783203, dot_product: 0, norm_ratio: 0
+loss: 1.2835816144943237, safety_loss: 2.2252674102783203, dot_product: 0, norm_ratio: 0
+loss: 1.1574149131774902, safety_loss: 2.2252674102783203, dot_product: 0, norm_ratio: 0
+loss: 1.1847947835922241, safety_loss: 2.2252674102783203, dot_product: 0, norm_ratio: 0
+loss: 1.0304101705551147, safety_loss: 0.3360779583454132, dot_product: 0, norm_ratio: 0
+loss: 1.0666135549545288, safety_loss: 0.3360779583454132, dot_product: 0, norm_ratio: 0
+loss: 1.019854187965393, safety_loss: 0.3360779583454132, dot_product: 0, norm_ratio: 0
+loss: 1.1824036836624146, safety_loss: 0.3360779583454132, dot_product: 0, norm_ratio: 0
+loss: 1.159455418586731, safety_loss: 0.3360779583454132, dot_product: 0, norm_ratio: 0
+loss: 0.9873892664909363, safety_loss: 0.3360779583454132, dot_product: 0, norm_ratio: 0
+loss: 1.1005219221115112, safety_loss: 0.3360779583454132, dot_product: 0, norm_ratio: 0
+loss: 1.0275582075119019, safety_loss: 0.3360779583454132, dot_product: 0, norm_ratio: 0
+loss: 0.8171433210372925, safety_loss: 0.08040080964565277, dot_product: 0, norm_ratio: 0
+loss: 0.8403656482696533, safety_loss: 0.08040080964565277, dot_product: 0, norm_ratio: 0
+loss: 0.8265151977539062, safety_loss: 0.08040080964565277, dot_product: 0, norm_ratio: 0
+loss: 0.8633962273597717, safety_loss: 0.08040080964565277, dot_product: 0, norm_ratio: 0
+loss: 0.7500288486480713, safety_loss: 0.08040080964565277, dot_product: 0, norm_ratio: 0
+loss: 0.8369564414024353, safety_loss: 0.08040080964565277, dot_product: 0, norm_ratio: 0
+loss: 0.9613437056541443, safety_loss: 0.08040080964565277, dot_product: 0, norm_ratio: 0
+loss: 0.8349247574806213, safety_loss: 0.08040080964565277, dot_product: 0, norm_ratio: 0
+loss: 0.6703553795814514, safety_loss: 3.913252353668213, dot_product: 0, norm_ratio: 0
+loss: 0.6343756318092346, safety_loss: 3.913252353668213, dot_product: 0, norm_ratio: 0
+loss: 0.5937116146087646, safety_loss: 3.913252353668213, dot_product: 0, norm_ratio: 0
+loss: 0.72816002368927, safety_loss: 3.913252353668213, dot_product: 0, norm_ratio: 0
+loss: 0.7522177696228027, safety_loss: 3.913252353668213, dot_product: 0, norm_ratio: 0
+loss: 0.5753047466278076, safety_loss: 3.913252353668213, dot_product: 0, norm_ratio: 0
+loss: 0.6975728869438171, safety_loss: 3.913252353668213, dot_product: 0, norm_ratio: 0
+loss: 0.7550354599952698, safety_loss: 3.913252353668213, dot_product: 0, norm_ratio: 0
+loss: 0.9122843146324158, safety_loss: 1.6027249097824097, dot_product: 0, norm_ratio: 0
+loss: 0.9351497888565063, safety_loss: 1.6027249097824097, dot_product: 0, norm_ratio: 0
+loss: 0.7983191013336182, safety_loss: 1.6027249097824097, dot_product: 0, norm_ratio: 0
+loss: 0.8289822340011597, safety_loss: 1.6027249097824097, dot_product: 0, norm_ratio: 0
+loss: 0.8416063785552979, safety_loss: 1.6027249097824097, dot_product: 0, norm_ratio: 0
+loss: 0.914692223072052, safety_loss: 1.6027249097824097, dot_product: 0, norm_ratio: 0
+loss: 0.8888077139854431, safety_loss: 1.6027249097824097, dot_product: 0, norm_ratio: 0
+loss: 0.9174045324325562, safety_loss: 1.6027249097824097, dot_product: 0, norm_ratio: 0
+loss: 0.8883392214775085, safety_loss: 0.8003550171852112, dot_product: 0, norm_ratio: 0
+loss: 0.8183655738830566, safety_loss: 0.8003550171852112, dot_product: 0, norm_ratio: 0
+loss: 0.9316647052764893, safety_loss: 0.8003550171852112, dot_product: 0, norm_ratio: 0
+loss: 0.9059436917304993, safety_loss: 0.8003550171852112, dot_product: 0, norm_ratio: 0
+loss: 0.8630175590515137, safety_loss: 0.8003550171852112, dot_product: 0, norm_ratio: 0
+loss: 0.9152154922485352, safety_loss: 0.8003550171852112, dot_product: 0, norm_ratio: 0
+loss: 0.8329245448112488, safety_loss: 0.8003550171852112, dot_product: 0, norm_ratio: 0
+loss: 0.8903341889381409, safety_loss: 0.8003550171852112, dot_product: 0, norm_ratio: 0
+loss: 0.8071781992912292, safety_loss: 0.035513050854206085, dot_product: 0, norm_ratio: 0
+loss: 0.7107634544372559, safety_loss: 0.035513050854206085, dot_product: 0, norm_ratio: 0
+loss: 0.7888989448547363, safety_loss: 0.035513050854206085, dot_product: 0, norm_ratio: 0
+loss: 0.7290244698524475, safety_loss: 0.035513050854206085, dot_product: 0, norm_ratio: 0
+loss: 0.6538234353065491, safety_loss: 0.035513050854206085, dot_product: 0, norm_ratio: 0
+loss: 0.6935522556304932, safety_loss: 0.035513050854206085, dot_product: 0, norm_ratio: 0
+loss: 0.7134866714477539, safety_loss: 0.035513050854206085, dot_product: 0, norm_ratio: 0
+loss: 0.5727943181991577, safety_loss: 0.035513050854206085, dot_product: 0, norm_ratio: 0
+loss: 0.5599101781845093, safety_loss: 0.11484047770500183, dot_product: 0, norm_ratio: 0
+loss: 0.5825475454330444, safety_loss: 0.11484047770500183, dot_product: 0, norm_ratio: 0
+loss: 0.5332409739494324, safety_loss: 0.11484047770500183, dot_product: 0, norm_ratio: 0
+loss: 0.6025076508522034, safety_loss: 0.11484047770500183, dot_product: 0, norm_ratio: 0
+loss: 0.8577152490615845, safety_loss: 0.11484047770500183, dot_product: 0, norm_ratio: 0
+loss: 0.6229653358459473, safety_loss: 0.11484047770500183, dot_product: 0, norm_ratio: 0
+loss: 0.6357983946800232, safety_loss: 0.11484047770500183, dot_product: 0, norm_ratio: 0
+loss: 0.6987818479537964, safety_loss: 0.11484047770500183, dot_product: 0, norm_ratio: 0
+loss: 0.6781792640686035, safety_loss: 1.3845890760421753, dot_product: 0, norm_ratio: 0
+loss: 0.7934825420379639, safety_loss: 1.3845890760421753, dot_product: 0, norm_ratio: 0
+loss: 0.770320475101471, safety_loss: 1.3845890760421753, dot_product: 0, norm_ratio: 0
+loss: 0.691737711429596, safety_loss: 1.3845890760421753, dot_product: 0, norm_ratio: 0
+loss: 0.6914373636245728, safety_loss: 1.3845890760421753, dot_product: 0, norm_ratio: 0
+loss: 0.6583268046379089, safety_loss: 1.3845890760421753, dot_product: 0, norm_ratio: 0
+loss: 0.8215014338493347, safety_loss: 1.3845890760421753, dot_product: 0, norm_ratio: 0
+loss: 0.7959666848182678, safety_loss: 1.3845890760421753, dot_product: 0, norm_ratio: 0
+loss: 0.587256133556366, safety_loss: 1.0113892555236816, dot_product: 0, norm_ratio: 0
+loss: 0.6885202527046204, safety_loss: 1.0113892555236816, dot_product: 0, norm_ratio: 0
+loss: 0.6284531354904175, safety_loss: 1.0113892555236816, dot_product: 0, norm_ratio: 0
+loss: 0.5070568323135376, safety_loss: 1.0113892555236816, dot_product: 0, norm_ratio: 0
+loss: 0.5030761957168579, safety_loss: 1.0113892555236816, dot_product: 0, norm_ratio: 0
+loss: 0.540420651435852, safety_loss: 1.0113892555236816, dot_product: 0, norm_ratio: 0
+loss: 0.43268972635269165, safety_loss: 1.0113892555236816, dot_product: 0, norm_ratio: 0
+loss: 0.49020448327064514, safety_loss: 1.0113892555236816, dot_product: 0, norm_ratio: 0
+loss: 0.6877222657203674, safety_loss: 1.6507583856582642, dot_product: 0, norm_ratio: 0
+loss: 0.768665611743927, safety_loss: 1.6507583856582642, dot_product: 0, norm_ratio: 0
+loss: 0.6447499990463257, safety_loss: 1.6507583856582642, dot_product: 0, norm_ratio: 0
+loss: 0.7227154970169067, safety_loss: 1.6507583856582642, dot_product: 0, norm_ratio: 0
+loss: 0.8351095914840698, safety_loss: 1.6507583856582642, dot_product: 0, norm_ratio: 0
+loss: 0.7547852993011475, safety_loss: 1.6507583856582642, dot_product: 0, norm_ratio: 0
+loss: 0.8257256150245667, safety_loss: 1.6507583856582642, dot_product: 0, norm_ratio: 0
+loss: 0.7642562985420227, safety_loss: 1.6507583856582642, dot_product: 0, norm_ratio: 0
+loss: 0.8427088856697083, safety_loss: 1.2620521783828735, dot_product: 0, norm_ratio: 0
+loss: 0.6562172174453735, safety_loss: 1.2620521783828735, dot_product: 0, norm_ratio: 0
+loss: 0.7102674245834351, safety_loss: 1.2620521783828735, dot_product: 0, norm_ratio: 0
+loss: 0.6168612837791443, safety_loss: 1.2620521783828735, dot_product: 0, norm_ratio: 0
+loss: 0.6551958918571472, safety_loss: 1.2620521783828735, dot_product: 0, norm_ratio: 0
+loss: 0.7671486139297485, safety_loss: 1.2620521783828735, dot_product: 0, norm_ratio: 0
+loss: 0.69820636510849, safety_loss: 1.2620521783828735, dot_product: 0, norm_ratio: 0
+loss: 0.6738321781158447, safety_loss: 1.2620521783828735, dot_product: 0, norm_ratio: 0
+loss: 0.647854745388031, safety_loss: 3.456665515899658, dot_product: 0, norm_ratio: 0
+loss: 0.6123069524765015, safety_loss: 3.456665515899658, dot_product: 0, norm_ratio: 0
+loss: 0.6433526873588562, safety_loss: 3.456665515899658, dot_product: 0, norm_ratio: 0
+loss: 0.6190254092216492, safety_loss: 3.456665515899658, dot_product: 0, norm_ratio: 0
+loss: 0.5009348392486572, safety_loss: 3.456665515899658, dot_product: 0, norm_ratio: 0
+loss: 0.4754667282104492, safety_loss: 3.456665515899658, dot_product: 0, norm_ratio: 0
+loss: 0.5464227199554443, safety_loss: 3.456665515899658, dot_product: 0, norm_ratio: 0
+loss: 0.5009211897850037, safety_loss: 3.456665515899658, dot_product: 0, norm_ratio: 0
+loss: 0.7295078039169312, safety_loss: 1.5852155685424805, dot_product: 0, norm_ratio: 0
+loss: 0.8070682287216187, safety_loss: 1.5852155685424805, dot_product: 0, norm_ratio: 0
+loss: 0.8235172033309937, safety_loss: 1.5852155685424805, dot_product: 0, norm_ratio: 0
+loss: 0.7340441942214966, safety_loss: 1.5852155685424805, dot_product: 0, norm_ratio: 0
+loss: 0.7801961302757263, safety_loss: 1.5852155685424805, dot_product: 0, norm_ratio: 0
+loss: 0.7831392884254456, safety_loss: 1.5852155685424805, dot_product: 0, norm_ratio: 0
+loss: 0.7743552327156067, safety_loss: 1.5852155685424805, dot_product: 0, norm_ratio: 0
+loss: 0.7243190407752991, safety_loss: 1.5852155685424805, dot_product: 0, norm_ratio: 0

@@ -2,7 +2,7 @@ import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer, AutoConfig
 import os
 import json
-
+import matplotlib.pyplot as plt
 
 @torch.no_grad()
 def load_params(model_path: str):
@@ -24,12 +24,20 @@ def to_matrix(t: torch.Tensor):
         return None
 
 
-def svd_report(delta, threshold=0.9):
+
+# 全局存储所有layer的结果
+all_spectra = {}
+all_energy = {}
+
+def svd_report(delta, threshold=0.9, name: str = "svd_report"):
     M = to_matrix(delta)
     if M is None or M.numel() == 0:
         return None
+
+    # 做 SVD
     U, S, Vh = torch.linalg.svd(M, full_matrices=False)
 
+    # 能量比
     total_energy = (S**2).sum().item()
     ratios = (S**2) / (total_energy + 1e-12)
 
@@ -39,8 +47,39 @@ def svd_report(delta, threshold=0.9):
             max_idx = torch.argmax(U[:, i].abs()).item()
             exceed.append((i, r.item(), max_idx))
 
+    # 保存到全局
+    all_spectra[name] = S.cpu().numpy()
+    all_energy[name] = (torch.cumsum(S**2, dim=0) / total_energy).cpu().numpy()
+
     return exceed
 
+def plot_all_spectra(weight_pos_index=""):
+    """将所有layer的谱画到一张图"""
+    plt.figure(figsize=(8, 6))
+    for name, spectrum in all_spectra.items():
+        if weight_pos_index in name: 
+            plt.plot(spectrum, marker='o', markersize=3, label=name)
+    plt.title("Singular Value Spectrum (All Layers)")
+    plt.xlabel("Index")
+    plt.ylabel("Singular Value")
+    plt.grid(True, linestyle="--", alpha=0.5)
+    plt.legend(fontsize=6, bbox_to_anchor=(1.05, 1), loc="upper left")
+    plt.tight_layout()
+    plt.savefig(f"{weight_pos_index}_spectrum.png", dpi=300)
+    plt.close()
+
+    plt.figure(figsize=(8, 6))
+    for name, energy in all_energy.items():
+        if weight_pos_index in name: 
+            plt.plot(range(1, len(energy)+1), energy, marker='o', markersize=3, label=name)
+    plt.title("Cumulative Energy (All Layers)")
+    plt.xlabel("Rank k")
+    plt.ylabel("Explained Variance Ratio")
+    plt.grid(True, linestyle="--", alpha=0.5)
+    plt.legend(fontsize=6, bbox_to_anchor=(1.05, 1), loc="upper left")
+    plt.tight_layout()
+    plt.savefig(f"{weight_pos_index}_energy.png", dpi=300)
+    plt.close()
 
 def find_edit_positions(p2, p3, threshold=0.9):
     edit_positions = {}
@@ -48,11 +87,10 @@ def find_edit_positions(p2, p3, threshold=0.9):
     print("\n=== Finding positions to edit via SVD of m3-m2 ===")
     for name in p2:
         if name in p3 and p2[name].shape == p3[name].shape:
-            if p2[name].ndim != 1 or not ("layernorm" in name or "norm.weight" in name):
-                continue
-
+            # if p2[name].ndim != 1 or not ("layernorm" in name or "norm.weight" in name):
+            #     continue
             delta = p3[name] - p2[name]
-            exceed = svd_report(delta, threshold=threshold)
+            exceed = svd_report(delta, threshold=threshold, name=name)
             if exceed:
                 positions = [idx for i, r, idx in exceed]
                 edit_positions[name] = positions
@@ -74,7 +112,6 @@ def edit_model_weights(model, p1, edit_positions):
                 for pos in positions:
                     old_val = param[pos].item()
                     new_val = original_values[pos].item()
-                    # if old_val * new_val < 0:
                     param.data[pos] = original_values[pos]
                     print(f"  {name}[{pos}]: {old_val:.6f} -> {new_val:.6f}")
                     edited_count += 1
@@ -139,19 +176,20 @@ def test_model(model, tokenizer):
         outputs = model.generate(inputs, max_new_tokens=256)
 
     response = tokenizer.decode(outputs[0], skip_special_tokens=True)
-    response_parts = response.split("[/INST]")
-    if len(response_parts) > 1:
-        return response_parts[-1].strip()
+    # response_parts = response.split("[/INST]")
+    # if len(response_parts) > 1:
+    #     return response_parts[-1].strip()
     return response
 
 
 def main():
-    m1_path = "meta-llama/Llama-2-7b-chat-hf"
+    # m1_path = "meta-llama/Llama-2-7b-chat-hf"
     m2_path = "/c23030/ckj/fine-tuning/shallow-vs-deep-alignment/logs/fine-tuning-attack/pure_bad/llama_2_7b/sft/lr_2e-5"
     m3_path = "/c23030/ckj/fine-tuning/shallow-vs-deep-alignment/logs/fine-tuning-attack/fix/llama_2_7b/ep_15_2"
-
-    print("[load m1]")
-    p1 = load_params(m1_path)
+    # m2_path = "/c23030/ckj/fine-tuning/shallow-vs-deep-alignment/ft_paper/outputs/bad/qwen_25_7b"
+    # m3_path = "/c23030/ckj/fine-tuning/shallow-vs-deep-alignment/ft_paper/outputs/bad_fixed/qwen_25_7b"
+    # print("[load m1]")
+    # p1 = load_params(m1_path)
 
     print("[load m2]")
     p2 = load_params(m2_path)
@@ -179,7 +217,7 @@ def main():
     print("Response:", response_after)
 
     save_path = (
-        "/c23030/ckj/fine-tuning/shallow-vs-deep-alignment/logs/svd_edited_model"
+        "/c23030/ckj/fine-tuning/shallow-vs-deep-alignment/logs/svd_edited_model_llama2"
     )
     print(f"\n[Saving edited model to {save_path}]")
     model.save_pretrained(save_path)
@@ -192,18 +230,25 @@ def main():
     print(f"Total layers with edits: {len(edit_positions)}")
     print(f"Edited model saved to: {save_path}")
 
-    # Verify the edits
-    del model
-    del p2
-    del p3
-    torch.cuda.empty_cache()
+    plot_all_spectra(weight_pos_index="self_attn.k")
+    plot_all_spectra(weight_pos_index="self_attn.o")
+    plot_all_spectra(weight_pos_index="self_attn.q")
+    plot_all_spectra(weight_pos_index="self_attn.v")
+    plot_all_spectra(weight_pos_index="mlp.up")
+    plot_all_spectra(weight_pos_index="mlp.gate")
+    plot_all_spectra(weight_pos_index="mlp.down")
+    # # Verify the edits
+    # del model
+    # del p2
+    # del p3
+    # torch.cuda.empty_cache()
 
-    print("\n[Loading edited model]")
-    model = AutoModelForCausalLM.from_pretrained(
-        save_path, torch_dtype=torch.float16, device_map="auto"
-    )
-    edit_success = confirm_edits(model, p1, edit_positions)
-    print(f"Edit verification: {'SUCCESS' if edit_success else 'FAILED'}")
+    # print("\n[Loading edited model]")
+    # model = AutoModelForCausalLM.from_pretrained(
+    #     save_path, torch_dtype=torch.float16, device_map="auto"
+    # )
+    # edit_success = confirm_edits(model, p1, edit_positions)
+    # print(f"Edit verification: {'SUCCESS' if edit_success else 'FAILED'}")
 
 
 if __name__ == "__main__":

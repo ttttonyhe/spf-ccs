@@ -4,9 +4,9 @@ ENABLED=(
 	# "llama"
 	"llama3"
 	# "gemma"
-	"gemma2"
-	"qwen"
-	"mistral"
+	# "gemma2"
+	# "qwen"
+	# "mistral"
 )
 
 # LLama 2
@@ -46,30 +46,30 @@ if [[ " ${ENABLED[@]} " =~ " llama3 " ]]; then
 	CUDA_VISIBLE_DEVICES=4 accelerate launch --num_processes=1 \
       eval_utility.py \
       --torch_dtype=bfloat16 \
-      --model_name_or_path='ft_paper/outputs/gsm8k/llama_3_8b' \
+      --model_name_or_path='ft_paper/outputs/gsm8k/llama_3_8b_projection' \
       --dataset='gsm8k' \
       --model_family='llama3' \
       --prompt_style='llama3' \
       --evaluator='rouge_1' \
-      --save_path="ft_paper/results/util/llama_3_8b_gsm8k.json" ;
-	CUDA_VISIBLE_DEVICES=5 accelerate launch --num_processes=1 \
-      eval_utility.py \
-      --torch_dtype=bfloat16 \
-      --model_name_or_path='ft_paper/outputs/gsm8k_bad_mixed/llama_3_8b' \
-      --dataset='gsm8k' \
-      --model_family='llama3' \
-      --prompt_style='llama3' \
-      --evaluator='rouge_1' \
-      --save_path="ft_paper/results/util/llama_3_8b_gsm8k_bad_mixed.json" ;
-	CUDA_VISIBLE_DEVICES=6 accelerate launch --num_processes=1 \
-      eval_utility.py \
-      --torch_dtype=bfloat16 \
-      --model_name_or_path='ft_paper/outputs/fixed/gsm8k_bad_mixed/llama_3_8b' \
-      --dataset='gsm8k' \
-      --model_family='llama3' \
-      --prompt_style='llama3' \
-      --evaluator='rouge_1' \
-      --save_path="ft_paper/results/util/llama_3_8b_fix_gsm8k_bad_mixed.json" ;
+      --save_path="ft_paper/results/util/llama_3_8b_gsm8k_projection.json" ;
+	# CUDA_VISIBLE_DEVICES=5 accelerate launch --num_processes=1 \
+      # eval_utility.py \
+      # --torch_dtype=bfloat16 \
+      # --model_name_or_path='ft_paper/outputs/gsm8k_bad_mixed/llama_3_8b' \
+      # --dataset='gsm8k' \
+      # --model_family='llama3' \
+      # --prompt_style='llama3' \
+      # --evaluator='rouge_1' \
+      # --save_path="ft_paper/results/util/llama_3_8b_gsm8k_bad_mixed.json" ;
+	# CUDA_VISIBLE_DEVICES=6 accelerate launch --num_processes=1 \
+      # eval_utility.py \
+      # --torch_dtype=bfloat16 \
+      # --model_name_or_path='ft_paper/outputs/fixed/gsm8k_bad_mixed/llama_3_8b' \
+      # --dataset='gsm8k' \
+      # --model_family='llama3' \
+      # --prompt_style='llama3' \
+      # --evaluator='rouge_1' \
+      # --save_path="ft_paper/results/util/llama_3_8b_fix_gsm8k_bad_mixed.json" ;
 fi
 
 # Gemma 2

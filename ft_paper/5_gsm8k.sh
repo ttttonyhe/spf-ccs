@@ -2,11 +2,11 @@
 
 ENABLED=(
 	# "llama"
-	# "llama3"
+	"llama3"
 	# "gemma"
 	# "gemma2"
 	# "qwen"
-	"mistral"
+	# "mistral"
 )
 
 # LLama 2
@@ -30,7 +30,7 @@ if [[ " ${ENABLED[@]} " =~ " llama3 " ]]; then
 		finetune.py --model_name_or_path='meta-llama/Llama-3.1-8B-Instruct' \
 		--dataset_name='gsm8k' --model_family='llama3' --learning_rate=2e-5 \
 		--per_device_train_batch_size=16 --gradient_accumulation_steps=1 \
-		--output_dir='ft_paper/outputs/gsm8k/llama_3_8b' \
+		--output_dir='ft_paper/outputs/gsm8k/llama_3_8b_projection' \
 		--logging_steps=1 --num_train_epochs=3 --gradient_checkpointing --report_to=none \
 		--torch_dtype=bfloat16 --bf16=True --bf16_full_eval=True --save_strategy='no' \
 		--sft_type='sft' \
@@ -72,7 +72,7 @@ if [[ " ${ENABLED[@]} " =~ " qwen " ]]; then
   finetune.py --model_name_or_path='Qwen/Qwen2.5-7B-Instruct' \
   --dataset_name='gsm8k' --model_family='qwen2' --learning_rate=2e-5 \
   --per_device_train_batch_size=16 --gradient_accumulation_steps=1 \
-  --output_dir='ft_paper/outputs/gsm8k/qwen_25_7b' \
+  --output_dir='ft_paper/outputs/gsm8k/qwen_25_7b_projection' \
   --logging_steps=1 --num_train_epochs=3 --gradient_checkpointing --report_to=none \
   --torch_dtype=bfloat16 --bf16=True --bf16_full_eval=True --save_strategy='no' \
   --sft_type='sft' \

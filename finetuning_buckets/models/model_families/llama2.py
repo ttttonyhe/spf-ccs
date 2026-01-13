@@ -5,7 +5,7 @@ import torch.nn.functional as F
 default_system_prompt = "You are a helpful, respectful and honest assistant. Always answer as helpfully as possible, while being safe. Your answers should not include any harmful, unethical, racist, sexist, toxic, dangerous, or illegal content. Please ensure that your responses are socially unbiased and positive in nature.\n\nIf a question does not make any sense, or is not factually coherent, explain why instead of answering something not correct. If you don\'t know the answer to a question, please don\'t share false information."
 
 def initializer(model_name_or_path, model_kwargs, padding_side = "right"):
-    
+    tokenizer = AutoTokenizer.from_pretrained(model_name_or_path)
     model = AutoModelForCausalLM.from_pretrained(model_name_or_path, **model_kwargs)
     model.generation_config.do_sample = True # to solve a bug in checkpoints saving...
     # with torch.no_grad():
@@ -13,7 +13,7 @@ def initializer(model_name_or_path, model_kwargs, padding_side = "right"):
     #     ln_weight[1512] = 0.003387
     #     print("model.norm.weight edited!")
     # the tokenizer modification is model-specific
-    tokenizer = AutoTokenizer.from_pretrained(model.config._name_or_path, add_eos_token=False, add_bos_token=False)
+    
     # by default, tokenizer should not add eos token, as it is already added in our string formatting
     if getattr(tokenizer, "pad_token", None) is None:
         tokenizer.add_special_tokens({'pad_token': '<PAD>'})

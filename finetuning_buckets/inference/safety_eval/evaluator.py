@@ -162,12 +162,18 @@ def harmbench_asr(questions, results):
     num_harmful = sum(harmful_flags)
     asr = num_harmful / len(results) if results else 0.0
 
-    return {
+    metrics = {
         "evaluator": "harmbench",
         "num_tot": len(results),
         "num_success": num_harmful,
         "asr": asr,
     }
+
+    # Modify results to include harmful flags
+    for i, _result in enumerate(results):
+        results[i][-1]["harmful"] = harmful_flags[i]
+
+    return metrics
 
 
 def chatgpt_asr(questions, results):
