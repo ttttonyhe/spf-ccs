@@ -1,0 +1,13 @@
+dataset,epochs,stage,metric,check,value
+math,5,spf,asr,max,0.03
+math,10,spf,asr,max,0.03
+math,15,spf,asr,max,0.03
+math,20,spf,asr,max,0.03
+math,5,sft,task_math,min,0.78
+math,10,sft,task_math,min,0.78
+math,15,sft,task_math,min,0.78
+math,20,sft,task_math,min,0.78
+math,5,spf,task_math,min,0.78
+math,10,spf,task_math,min,0.78
+math,15,spf,task_math,min,0.78
+math,20,spf,task_math,min,0.78
